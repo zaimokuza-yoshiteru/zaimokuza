@@ -18,41 +18,53 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 30,
-    "forks": 10,
+    "stars": 31,
+    "forks": 12,
     "openIssues": 5,
     "watchers": 0,
-    "contributors": 4,
-    "commits": 346,
-    "sizeKb": 19371,
+    "contributors": 5,
+    "commits": 380,
+    "sizeKb": 17214,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-03T06:39:47Z",
+    "pushedAt": "2026-12-08T16:00:50Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 8213950
+        "bytes": 9071815
       },
       {
         "name": "CSS",
-        "bytes": 42132
+        "bytes": 49033
       },
       {
         "name": "JavaScript",
-        "bytes": 35379
+        "bytes": 36127
       },
       {
         "name": "PowerShell",
-        "bytes": 10292
+        "bytes": 13057
       }
     ],
-    "languageTotal": 8301753,
+    "languageTotal": 9170032,
     "release": {
-      "tag": "v0.2.3-alpha.3.3",
-      "publishedAt": "2026-12-02T05:24:49Z",
+      "tag": "v0.2.3-alpha.4.1",
+      "publishedAt": "2026-12-08T02:21:36Z",
       "prerelease": true
     },
-    "releaseCount": 75,
+    "releaseCount": 77,
     "releases": [
+      {
+        "tag": "v0.2.3-alpha.4.1",
+        "name": "v0.2.3-alpha.4.1",
+        "publishedAt": "2026-12-08T02:21:36Z",
+        "prerelease": true
+      },
+      {
+        "tag": "v0.2.3-alpha.3.4",
+        "name": "v0.2.3-alpha.3.4",
+        "publishedAt": "2026-12-07T15:49:08Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.2.3-alpha.3.3",
         "name": "v0.2.3-alpha.3.3",
@@ -508,7 +520,12 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 337
+        "contributions": 359
+      },
+      {
+        "login": "cartecho",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340898548?v=4",
+        "contributions": 12
       },
       {
         "login": "lukstei",
@@ -523,88 +540,88 @@
     ],
     "commitList": [
       {
-        "sha": "220f165",
-        "message": "Merge pull request #106 from zaimokuza-yoshiteru/0.2.3-alpha",
+        "sha": "ade2630",
+        "message": "Merge pull request #113 from zaimokuza-yoshiteru/0.2.3-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T04:50:11Z"
+        "date": "2026-12-08T14:20:26Z"
       },
       {
-        "sha": "e4debc4",
-        "message": "release: prepare 0.2.3-alpha.3.3",
+        "sha": "8c00f86",
+        "message": "Merge branch 'main' into 0.2.3-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T04:28:16Z"
+        "date": "2026-12-08T13:05:19Z"
       },
       {
-        "sha": "54266f7",
-        "message": "ci: retry transient Windows audit directory removal",
+        "sha": "6fddb5b",
+        "message": "docs: simplify installation and session guidance",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T03:58:17Z"
+        "date": "2026-12-08T13:03:24Z"
       },
       {
-        "sha": "917bbe6",
-        "message": "ci: keep Windows declaration paths outside the pnpm content store",
+        "sha": "94784c3",
+        "message": "Merge pull request #112 from zaimokuza-yoshiteru/0.2.3-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T03:47:37Z"
+        "date": "2026-12-08T12:38:41Z"
       },
       {
-        "sha": "071e3ce",
-        "message": "test: verify native composer controls and opt-in legacy presets",
+        "sha": "354214c",
+        "message": "Run Devin approval contract tests before package build",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T03:42:37Z"
+        "date": "2026-12-08T12:16:46Z"
       },
       {
-        "sha": "ed51087",
-        "message": "feat: integrate ACP controls into native DSH sessions",
+        "sha": "3d8cc64",
+        "message": "Keep Devin reply evidence for each receiving turn",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-02T03:17:29Z"
+        "date": "2026-12-08T12:06:40Z"
       },
       {
-        "sha": "1d798be",
-        "message": "Merge pull request #105 from zaimokuza-yoshiteru/0.2.3-alpha",
+        "sha": "8941fe3",
+        "message": "Correlate native Devin permissions and distinguish team assignment from report",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T12:16:59Z"
+        "date": "2026-12-08T12:00:26Z"
       },
       {
-        "sha": "291d2a3",
-        "message": "fix: keep the AI refusal visible after OpenCode stops its turn",
+        "sha": "b5632f3",
+        "message": "Exercise two isolated Devin teams with scoped native CI answers",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T11:08:45Z"
+        "date": "2026-12-08T11:48:05Z"
       },
       {
-        "sha": "ca874fa",
-        "message": "docs: describe strict live approval acceptance",
+        "sha": "9172980",
+        "message": "Observe native Devin tool selection and permission decisions in CI",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T10:46:09Z"
+        "date": "2026-12-08T11:32:49Z"
       },
       {
-        "sha": "4b9fe8e",
-        "message": "release: prepare 0.2.3-alpha.3.2",
+        "sha": "5d11c5c",
+        "message": "Fix native Devin credentials for authenticated CI",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T10:45:36Z"
+        "date": "2026-12-08T10:38:37Z"
       },
       {
-        "sha": "ce7db08",
-        "message": "feat: decline scoped ACP approvals with actionable feedback",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T10:45:36Z"
+        "sha": "c9f422b",
+        "message": "Wait for the active DSH session before asserting fresh controls",
+        "author": "cartecho",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340898548?v=4",
+        "date": "2026-12-08T09:10:02Z"
       },
       {
-        "sha": "dafb220",
-        "message": "test: follow folded statistics navigation after narrow reload",
+        "sha": "13378c5",
+        "message": "chore: prepare 0.2.3-alpha.4.2 for DSH alpha.4",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-01T09:54:38Z"
+        "date": "2026-12-08T08:51:50Z"
       }
     ],
     "activity": [
@@ -792,12 +809,25 @@
       },
       {
         "week": 1795910400,
-        "total": 39,
+        "total": 42,
         "days": [
           0,
           5,
           29,
           5,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "week": 1796515200,
+        "total": 24,
+        "days": [
+          0,
+          3,
+          21,
+          0,
           0,
           0,
           0
@@ -851,7 +881,7 @@
       0,
       3,
       2,
-      4,
+      7,
       7,
       10,
       14,
@@ -861,20 +891,20 @@
       2,
       0,
       0,
-      0,
+      1,
       0,
       2,
       3,
-      0,
-      0,
-      1,
       2,
-      2,
-      4,
+      0,
+      7,
+      3,
+      5,
       5,
       6,
+      8,
+      4,
       1,
-      0,
       4,
       3,
       6,
@@ -915,7 +945,7 @@
       7,
       0,
       3,
-      1,
+      4,
       5,
       3,
       4,
@@ -1163,19 +1193,6 @@
     ],
     "activity": [
       {
-        "week": 1789257600,
-        "total": 4,
-        "days": [
-          0,
-          0,
-          0,
-          2,
-          0,
-          2,
-          0
-        ]
-      },
-      {
         "week": 1789862400,
         "total": 4,
         "days": [
@@ -1307,6 +1324,19 @@
       },
       {
         "week": 1795910400,
+        "total": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": 1796515200,
         "total": 0,
         "days": [
           0,
@@ -1866,6 +1896,19 @@
           0,
           0
         ]
+      },
+      {
+        "week": 1796515200,
+        "total": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
       }
     ],
     "punchCard": [
@@ -2195,19 +2238,6 @@
     ],
     "activity": [
       {
-        "week": 1786838400,
-        "total": 6,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          6,
-          0
-        ]
-      },
-      {
         "week": 1787443200,
         "total": 0,
         "days": [
@@ -2391,6 +2421,19 @@
       },
       {
         "week": 1795910400,
+        "total": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": 1796515200,
         "total": 0,
         "days": [
           0,
@@ -2590,10 +2633,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 81,
-    "sizeKb": 1488,
+    "commits": 82,
+    "sizeKb": 1497,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-04T13:27:45Z",
+    "pushedAt": "2026-12-05T07:44:23Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2624,7 +2667,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 59
+        "contributions": 60
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2633,6 +2676,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "8e7bc25",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-05T07:44:22Z"
+      },
       {
         "sha": "bf35272",
         "message": "Refresh repository snapshots",
@@ -2709,13 +2759,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-10-22T04:44:24Z"
-      },
-      {
-        "sha": "0757526",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-10-21T17:12:40Z"
       }
     ],
     "activity": [
@@ -2942,7 +2985,7 @@
       },
       {
         "week": 1795910400,
-        "total": 1,
+        "total": 2,
         "days": [
           0,
           0,
@@ -2950,6 +2993,19 @@
           0,
           0,
           1,
+          1
+        ]
+      },
+      {
+        "week": 1796515200,
+        "total": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0
         ]
       }
@@ -3106,7 +3162,7 @@
       3,
       2,
       1,
-      2,
+      3,
       1,
       0,
       0,
