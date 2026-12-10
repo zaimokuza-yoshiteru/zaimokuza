@@ -23,36 +23,46 @@
     "openIssues": 5,
     "watchers": 0,
     "contributors": 5,
-    "commits": 380,
-    "sizeKb": 17214,
+    "commits": 393,
+    "sizeKb": 17953,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-08T16:00:50Z",
+    "pushedAt": "2026-12-10T02:42:00Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 9071815
-      },
-      {
-        "name": "CSS",
-        "bytes": 49033
+        "bytes": 9119679
       },
       {
         "name": "JavaScript",
-        "bytes": 36127
+        "bytes": 78436
+      },
+      {
+        "name": "CSS",
+        "bytes": 49175
       },
       {
         "name": "PowerShell",
-        "bytes": 13057
+        "bytes": 18005
+      },
+      {
+        "name": "C",
+        "bytes": 5194
       }
     ],
-    "languageTotal": 9170032,
+    "languageTotal": 9270489,
     "release": {
-      "tag": "v0.2.3-alpha.4.1",
-      "publishedAt": "2026-12-08T02:21:36Z",
+      "tag": "v0.2.3-alpha.4.3",
+      "publishedAt": "2026-12-09T11:07:01Z",
       "prerelease": true
     },
-    "releaseCount": 77,
+    "releaseCount": 78,
     "releases": [
+      {
+        "tag": "v0.2.3-alpha.4.3",
+        "name": "v0.2.3-alpha.4.3",
+        "publishedAt": "2026-12-09T11:07:01Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.2.3-alpha.4.1",
         "name": "v0.2.3-alpha.4.1",
@@ -520,7 +530,7 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 359
+        "contributions": 372
       },
       {
         "login": "cartecho",
@@ -540,88 +550,88 @@
     ],
     "commitList": [
       {
-        "sha": "ade2630",
-        "message": "Merge pull request #113 from zaimokuza-yoshiteru/0.2.3-alpha",
+        "sha": "8257d82",
+        "message": "Merge pull request #114 from zaimokuza-yoshiteru/0.2.3-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T14:20:26Z"
+        "date": "2026-12-09T10:27:26Z"
       },
       {
-        "sha": "8c00f86",
-        "message": "Merge branch 'main' into 0.2.3-alpha",
+        "sha": "699d0de",
+        "message": "Release 0.2.3-alpha.4.3 with Windows compatibility fixes and streamlined regression tests",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T13:05:19Z"
+        "date": "2026-12-09T10:09:45Z"
       },
       {
-        "sha": "6fddb5b",
-        "message": "docs: simplify installation and session guidance",
+        "sha": "de435ef",
+        "message": "fix: launch official npm Agent entry points on Windows",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T13:03:24Z"
+        "date": "2026-12-09T06:53:39Z"
       },
       {
-        "sha": "94784c3",
-        "message": "Merge pull request #112 from zaimokuza-yoshiteru/0.2.3-alpha",
+        "sha": "bb7a5b6",
+        "message": "test: exercise Windows catalog launchers and compare the signed-in Devin plan",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T12:38:41Z"
+        "date": "2026-12-09T06:40:33Z"
       },
       {
-        "sha": "354214c",
-        "message": "Run Devin approval contract tests before package build",
+        "sha": "783d7d4",
+        "message": "test: verify the official Windows signed-out CLI through the DSH panel",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T12:16:46Z"
+        "date": "2026-12-09T06:08:46Z"
       },
       {
-        "sha": "3d8cc64",
-        "message": "Keep Devin reply evidence for each receiving turn",
+        "sha": "9af4f36",
+        "message": "test: identify Windows Explorer access denial and capture agy help",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T12:06:40Z"
+        "date": "2026-12-09T04:06:22Z"
       },
       {
-        "sha": "8941fe3",
-        "message": "Correlate native Devin permissions and distinguish team assignment from report",
+        "sha": "e9f9946",
+        "message": "test: verify official Windows agy and diagnose native desktop availability",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T12:00:26Z"
+        "date": "2026-12-09T03:54:00Z"
       },
       {
-        "sha": "b5632f3",
-        "message": "Exercise two isolated Devin teams with scoped native CI answers",
+        "sha": "78a68e7",
+        "message": "fix: verify restored model ownership and run independent Windows checks",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T11:48:05Z"
+        "date": "2026-12-09T03:18:40Z"
       },
       {
-        "sha": "9172980",
-        "message": "Observe native Devin tool selection and permission decisions in CI",
+        "sha": "c1da84a",
+        "message": "fix: migrate Windows sessions on their original execution host",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T11:32:49Z"
+        "date": "2026-12-09T03:02:37Z"
       },
       {
-        "sha": "5d11c5c",
-        "message": "Fix native Devin credentials for authenticated CI",
+        "sha": "08c2c3e",
+        "message": "fix: accept the published OpenCode npm bin spelling on Windows",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T10:38:37Z"
+        "date": "2026-12-09T02:59:26Z"
       },
       {
-        "sha": "c9f422b",
-        "message": "Wait for the active DSH session before asserting fresh controls",
-        "author": "cartecho",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/340898548?v=4",
-        "date": "2026-12-08T09:10:02Z"
-      },
-      {
-        "sha": "13378c5",
-        "message": "chore: prepare 0.2.3-alpha.4.2 for DSH alpha.4",
+        "sha": "9238b11",
+        "message": "test: exercise packaged Windows quota, Office and computer use in DSH",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-08T08:51:50Z"
+        "date": "2026-12-09T02:43:18Z"
+      },
+      {
+        "sha": "75f4490",
+        "message": "fix: support Windows account queries, OpenCode launchers and session paths",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-09T02:35:22Z"
       }
     ],
     "activity": [
@@ -822,12 +832,12 @@
       },
       {
         "week": 1796515200,
-        "total": 24,
+        "total": 36,
         "days": [
           0,
           3,
           21,
-          0,
+          12,
           0,
           0,
           0
@@ -907,7 +917,7 @@
       1,
       4,
       3,
-      6,
+      7,
       2,
       0,
       0,
@@ -917,15 +927,15 @@
       1,
       0,
       0,
+      5,
+      7,
+      3,
       2,
-      4,
-      2,
-      2,
-      8,
+      11,
       9,
       11,
       3,
-      1,
+      2,
       3,
       6,
       0,
@@ -1192,6 +1202,19 @@
       }
     ],
     "activity": [
+      {
+        "week": 1789257600,
+        "total": 4,
+        "days": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
       {
         "week": 1789862400,
         "total": 4,
@@ -2633,10 +2656,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 82,
-    "sizeKb": 1497,
+    "commits": 83,
+    "sizeKb": 1512,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-05T07:44:23Z",
+    "pushedAt": "2026-12-08T23:33:21Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2667,7 +2690,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 60
+        "contributions": 61
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2676,6 +2699,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "1478492",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-08T23:33:19Z"
+      },
       {
         "sha": "8e7bc25",
         "message": "Refresh repository snapshots",
@@ -2752,13 +2782,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-10-24T04:36:13Z"
-      },
-      {
-        "sha": "8ac25ec",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-10-22T04:44:24Z"
       }
     ],
     "activity": [
@@ -2998,11 +3021,11 @@
       },
       {
         "week": 1796515200,
-        "total": 0,
+        "total": 1,
         "days": [
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -3082,7 +3105,7 @@
       0,
       0,
       0,
-      1,
+      2,
       4,
       0,
       0,
