@@ -18,23 +18,23 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 32,
+    "stars": 34,
     "forks": 13,
     "openIssues": 1,
     "watchers": 0,
     "contributors": 6,
-    "commits": 459,
-    "sizeKb": 17136,
+    "commits": 476,
+    "sizeKb": 17733,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-14T03:30:47Z",
+    "pushedAt": "2026-12-15T06:19:25Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 9525321
+        "bytes": 9562292
       },
       {
         "name": "JavaScript",
-        "bytes": 100093
+        "bytes": 100136
       },
       {
         "name": "CSS",
@@ -45,14 +45,32 @@
         "bytes": 23065
       }
     ],
-    "languageTotal": 9707666,
+    "languageTotal": 9744680,
     "release": {
-      "tag": "v0.3.0-rc.1.4",
-      "publishedAt": "2026-12-13T15:51:54Z",
+      "tag": "v0.3.0-rc.2.2",
+      "publishedAt": "2026-12-15T05:37:43Z",
       "prerelease": true
     },
-    "releaseCount": 85,
+    "releaseCount": 88,
     "releases": [
+      {
+        "tag": "v0.3.0-rc.2.2",
+        "name": "v0.3.0-rc.2.2",
+        "publishedAt": "2026-12-15T05:37:43Z",
+        "prerelease": true
+      },
+      {
+        "tag": "v0.3.0-rc.2.1",
+        "name": "v0.3.0-rc.2.1",
+        "publishedAt": "2026-12-14T11:53:30Z",
+        "prerelease": true
+      },
+      {
+        "tag": "v0.3.0-rc.1.5",
+        "name": "v0.3.0-rc.1.5",
+        "publishedAt": "2026-12-14T04:09:39Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.3.0-rc.1.4",
         "name": "v0.3.0-rc.1.4",
@@ -568,7 +586,7 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 435
+        "contributions": 452
       },
       {
         "login": "cartecho",
@@ -593,91 +611,104 @@
     ],
     "commitList": [
       {
-        "sha": "10b6d9e",
-        "message": "Merge pull request #132 from zaimokuza-yoshiteru/codex/rc-1-4-installation",
+        "sha": "0d9dbd4",
+        "message": "Merge pull request #142 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T16:17:17Z"
+        "date": "2026-12-15T06:19:24Z"
       },
       {
-        "sha": "b8cac74",
-        "message": "docs: show the published 0.3.0-rc.1.4 installation commands",
+        "sha": "67a73f0",
+        "message": "docs: point both installation guides at the verified 0.3.0-rc.2.2 release (#141)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T15:54:29Z"
+        "date": "2026-12-15T05:54:27Z"
       },
       {
-        "sha": "5986abd",
-        "message": "Merge pull request #131 from zaimokuza-yoshiteru/codex/rc1-plugin-experience",
+        "sha": "2ef11a4",
+        "message": "Merge pull request #140 from zaimokuza-yoshiteru/codex/rc2-permission-review",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T15:39:01Z"
+        "date": "2026-12-15T05:01:35Z"
       },
       {
-        "sha": "3479f3e",
-        "message": "test: use the native absolute path for redirected Codex accounts",
+        "sha": "12af5e2",
+        "message": "chore: prepare 0.3.0-rc.2.2 for DSH 0.3.0-rc.2",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T15:20:02Z"
+        "date": "2026-12-15T04:39:43Z"
       },
       {
-        "sha": "2456ccf",
-        "message": "fix: show verified ACP quota automatically in the composer for 0.3.0-rc.1.4",
+        "sha": "c85f13f",
+        "message": "fix: show approval scope for blank and duplicate option labels",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T15:08:23Z"
+        "date": "2026-12-15T04:39:43Z"
       },
       {
-        "sha": "a22dfa8",
-        "message": "docs: show the published 0.3.0-rc.1.3 installation commands (#130)",
+        "sha": "3b664c2",
+        "message": "fix: preflight exact CodeBuddy and Codex DSH patch arguments",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T13:53:52Z"
+        "date": "2026-12-15T04:39:43Z"
       },
       {
-        "sha": "367ad7b",
-        "message": "docs: show the published 0.3.0-rc.1.3 installation commands",
+        "sha": "18f4bf8",
+        "message": "fix: withdraw stale ACP permissions across human and automatic decisions",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T11:50:50Z"
+        "date": "2026-12-15T04:39:43Z"
       },
       {
-        "sha": "89941ea",
-        "message": "fix: show ACP discovery progress in plugin details for 0.3.0-rc.1.3 (#129)",
+        "sha": "fa1a61d",
+        "message": "Merge pull request #139 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T11:33:02Z"
+        "date": "2026-12-15T03:18:49Z"
       },
       {
-        "sha": "fa86f39",
-        "message": "fix: show ACP discovery progress in plugin details for 0.3.0-rc.1.3",
+        "sha": "5d6a46e",
+        "message": "docs: show the published 0.3.0-rc.2.1 installation commands (#138)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T11:14:19Z"
+        "date": "2026-12-15T02:57:29Z"
       },
       {
-        "sha": "e4b0b85",
-        "message": "docs: show the published 0.3.0-rc.1.2 install commands (#128)",
+        "sha": "16086bd",
+        "message": "Merge pull request #137 from zaimokuza-yoshiteru/codex/dsh-030-rc2-release",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T09:24:26Z"
+        "date": "2026-12-14T10:49:28Z"
       },
       {
-        "sha": "db9d259",
-        "message": "docs: show the published 0.3.0-rc.1.2 install commands",
+        "sha": "68e26a0",
+        "message": "feat: target DSH 0.3.0-rc.2 and open native Subagent settings directly",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T09:03:46Z"
+        "date": "2026-12-14T10:24:07Z"
       },
       {
-        "sha": "8bb0166",
-        "message": "feat: improve ACP controls, usage and diagnostics for 0.3.0-rc.1.2 (#127)",
+        "sha": "0c16879",
+        "message": "fix: reject malformed patches for verified DSH tools before approval (#136)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T08:44:51Z"
+        "date": "2026-12-14T10:19:44Z"
       }
     ],
     "activity": [
+      {
+        "week": 1787443200,
+        "total": 26,
+        "days": [
+          0,
+          9,
+          0,
+          3,
+          3,
+          2,
+          9
+        ]
+      },
       {
         "week": 1788048000,
         "total": 17,
@@ -875,11 +906,11 @@
       },
       {
         "week": 1797120000,
-        "total": 9,
+        "total": 21,
         "days": [
           9,
-          0,
-          0,
+          6,
+          6,
           0,
           0,
           0,
@@ -923,14 +954,14 @@
       0,
       1,
       0,
-      0,
+      3,
       1,
       0,
-      1,
+      2,
       5,
       4,
       1,
-      0,
+      2,
       0,
       3,
       2,
@@ -946,10 +977,10 @@
       0,
       1,
       0,
-      2,
       3,
-      2,
-      0,
+      3,
+      6,
+      1,
       7,
       3,
       5,
@@ -1074,25 +1105,25 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 1,
-    "commits": 13,
-    "sizeKb": 14754,
+    "commits": 14,
+    "sizeKb": 16781,
     "createdAt": "2026-12-12T12:13:46Z",
-    "pushedAt": "2026-12-14T03:42:57Z",
+    "pushedAt": "2026-12-14T09:36:29Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 912965
+        "bytes": 1107854
       },
       {
         "name": "CSS",
-        "bytes": 121626
+        "bytes": 135565
       },
       {
         "name": "C#",
         "bytes": 4619
       }
     ],
-    "languageTotal": 1039705,
+    "languageTotal": 1248533,
     "release": null,
     "releaseCount": 0,
     "releases": null,
@@ -1100,10 +1131,17 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 13
+        "contributions": 14
       }
     ],
     "commitList": [
+      {
+        "sha": "52992c3",
+        "message": "Add code-managed schedules, task history and diagnostics, and refine desktop navigation",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-14T09:36:40Z"
+      },
       {
         "sha": "b9394ad",
         "message": "Isolate guided workspace demos, guard workflow upgrades and refine keyboard navigation",
@@ -1180,22 +1218,15 @@
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
         "date": "2026-12-12T12:31:55Z"
-      },
-      {
-        "sha": "2e67676",
-        "message": "Draw background parcels and the peeking bot with connected particles",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-12T12:19:11Z"
       }
     ],
     "activity": [
       {
         "week": 1797120000,
-        "total": 10,
+        "total": 11,
         "days": [
           8,
-          2,
+          3,
           0,
           0,
           0,
@@ -1246,7 +1277,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -1531,6 +1562,19 @@
       }
     ],
     "activity": [
+      {
+        "week": 1786233600,
+        "total": 21,
+        "days": [
+          0,
+          0,
+          10,
+          0,
+          6,
+          5,
+          0
+        ]
+      },
       {
         "week": 1786838400,
         "total": 0,
@@ -1953,10 +1997,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 84,
-    "sizeKb": 1523,
+    "commits": 85,
+    "sizeKb": 1539,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-10T02:59:54Z",
+    "pushedAt": "2026-12-14T03:47:32Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -1987,7 +2031,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 62
+        "contributions": 63
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -1996,6 +2040,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "7ec0306",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-14T03:47:31Z"
+      },
       {
         "sha": "e9f893a",
         "message": "Refresh repository snapshots",
@@ -2072,13 +2123,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-10-27T05:03:45Z"
-      },
-      {
-        "sha": "c94fff9",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-10-26T18:42:49Z"
       }
     ],
     "activity": [
@@ -2318,10 +2362,10 @@
       },
       {
         "week": 1797120000,
-        "total": 0,
+        "total": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -2358,7 +2402,7 @@
       0,
       0,
       0,
-      0,
+      1,
       1,
       2,
       0,
