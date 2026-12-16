@@ -18,15 +18,15 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 34,
+    "stars": 35,
     "forks": 13,
-    "openIssues": 1,
+    "openIssues": 2,
     "watchers": 0,
-    "contributors": 6,
-    "commits": 476,
-    "sizeKb": 17944,
+    "contributors": 7,
+    "commits": 494,
+    "sizeKb": 17718,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-16T05:35:52Z",
+    "pushedAt": "2026-12-16T20:08:43Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -47,12 +47,18 @@
     ],
     "languageTotal": 9744680,
     "release": {
-      "tag": "v0.3.0-rc.2.2",
-      "publishedAt": "2026-12-15T05:37:43Z",
+      "tag": "v0.3.0-rc.3.1",
+      "publishedAt": "2026-12-16T18:55:58Z",
       "prerelease": true
     },
-    "releaseCount": 88,
+    "releaseCount": 89,
     "releases": [
+      {
+        "tag": "v0.3.0-rc.3.1",
+        "name": "v0.3.0-rc.3.1",
+        "publishedAt": "2026-12-16T18:55:58Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.3.0-rc.2.2",
         "name": "v0.3.0-rc.2.2",
@@ -586,7 +592,7 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 452
+        "contributions": 469
       },
       {
         "login": "cartecho",
@@ -607,92 +613,97 @@
         "login": "DenAbr",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1344505?v=4",
         "contributions": 1
+      },
+      {
+        "login": "NateScarlet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21083014?v=4",
+        "contributions": 1
       }
     ],
     "commitList": [
       {
-        "sha": "0d9dbd4",
-        "message": "Merge pull request #142 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "5f3de4d",
+        "message": "Merge pull request #146 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T06:19:24Z"
+        "date": "2026-12-16T20:08:42Z"
       },
       {
-        "sha": "67a73f0",
-        "message": "docs: point both installation guides at the verified 0.3.0-rc.2.2 release (#141)",
+        "sha": "b883978",
+        "message": "Merge branch 'main' into 0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T05:54:27Z"
+        "date": "2026-12-16T19:14:26Z"
       },
       {
-        "sha": "2ef11a4",
-        "message": "Merge pull request #140 from zaimokuza-yoshiteru/codex/rc2-permission-review",
+        "sha": "5bf6340",
+        "message": "docs: update installation guides for 0.3.0-rc.3.1 (#145)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T05:01:35Z"
+        "date": "2026-12-16T19:12:52Z"
       },
       {
-        "sha": "12af5e2",
-        "message": "chore: prepare 0.3.0-rc.2.2 for DSH 0.3.0-rc.2",
+        "sha": "c3d0686",
+        "message": "docs: describe the RC.3 regression fixes in both release summaries",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T04:39:43Z"
+        "date": "2026-12-16T18:01:13Z"
       },
       {
-        "sha": "c85f13f",
-        "message": "fix: show approval scope for blank and duplicate option labels",
+        "sha": "47fb706",
+        "message": "fix: keep duplicate Agent command names distinct during search",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T04:39:43Z"
+        "date": "2026-12-16T18:01:13Z"
       },
       {
-        "sha": "3b664c2",
-        "message": "fix: preflight exact CodeBuddy and Codex DSH patch arguments",
+        "sha": "3ea123b",
+        "message": "fix: detach host subcalls on conflicting MCP input updates",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T04:39:43Z"
+        "date": "2026-12-16T18:01:13Z"
       },
       {
-        "sha": "18f4bf8",
-        "message": "fix: withdraw stale ACP permissions across human and automatic decisions",
+        "sha": "cf8392f",
+        "message": "fix: keep queued ACP owner requests moving past rejected LiveShare input",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T04:39:43Z"
+        "date": "2026-12-16T18:01:13Z"
       },
       {
-        "sha": "fa1a61d",
-        "message": "Merge pull request #139 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "afb21f7",
+        "message": "fix: make the Agent command directory responsive and keep search stable",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T03:18:49Z"
+        "date": "2026-12-16T17:00:29Z"
       },
       {
-        "sha": "5d6a46e",
-        "message": "docs: show the published 0.3.0-rc.2.1 installation commands (#138)",
+        "sha": "ef54331",
+        "message": "test: match the exact Windows CUA application subject on RC.3 approval cards",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-15T02:57:29Z"
+        "date": "2026-12-16T13:35:13Z"
       },
       {
-        "sha": "16086bd",
-        "message": "Merge pull request #137 from zaimokuza-yoshiteru/codex/dsh-030-rc2-release",
+        "sha": "de54e21",
+        "message": "feat: adapt to DSH 0.3.0-rc.3 and preserve Computer Use subcall ownership",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-14T10:49:28Z"
+        "date": "2026-12-16T13:21:50Z"
       },
       {
-        "sha": "68e26a0",
-        "message": "feat: target DSH 0.3.0-rc.2 and open native Subagent settings directly",
+        "sha": "7ac5d35",
+        "message": "fix: require exact approval choices when restoring ACP question labels (#143)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-14T10:24:07Z"
+        "date": "2026-12-16T13:18:16Z"
       },
       {
-        "sha": "0c16879",
-        "message": "fix: reject malformed patches for verified DSH tools before approval (#136)",
+        "sha": "0b506aa",
+        "message": "Merge PR #144: restore recommended option values for ACP questions",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-14T10:19:44Z"
+        "date": "2026-12-16T13:17:13Z"
       }
     ],
     "activity": [
@@ -906,13 +917,13 @@
       },
       {
         "week": 1797120000,
-        "total": 21,
+        "total": 36,
         "days": [
           9,
           6,
           6,
-          0,
-          0,
+          9,
+          6,
           0,
           0
         ]
@@ -994,7 +1005,7 @@
       7,
       2,
       0,
-      0,
+      1,
       0,
       0,
       1,
@@ -1004,21 +1015,21 @@
       5,
       7,
       3,
-      2,
-      11,
-      9,
+      5,
+      12,
+      10,
       11,
       3,
       2,
       3,
       6,
-      0,
+      3,
       3,
       2,
       4,
-      3,
+      4,
+      5,
       1,
-      0,
       0,
       0,
       0,
@@ -1997,10 +2008,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 86,
-    "sizeKb": 1551,
+    "commits": 87,
+    "sizeKb": 1560,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-15T10:05:08Z",
+    "pushedAt": "2026-12-16T05:57:11Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2031,7 +2042,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 64
+        "contributions": 65
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2040,6 +2051,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "ddbe14b",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-16T05:57:10Z"
+      },
       {
         "sha": "4143b20",
         "message": "Refresh repository snapshots",
@@ -2116,13 +2134,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-10-28T05:41:57Z"
-      },
-      {
-        "sha": "7571925",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-10-27T18:01:58Z"
       }
     ],
     "activity": [
@@ -2375,12 +2386,12 @@
       },
       {
         "week": 1797120000,
-        "total": 2,
+        "total": 3,
         "days": [
           0,
           1,
           1,
-          0,
+          1,
           0,
           0,
           0
@@ -2465,7 +2476,7 @@
       0,
       0,
       2,
-      2,
+      3,
       0,
       0,
       0,
