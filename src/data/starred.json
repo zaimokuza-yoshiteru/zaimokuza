@@ -15,10 +15,10 @@
     ],
     "license": "MIT",
     "defaultBranch": "master",
-    "stars": 296248,
-    "forks": 37270,
+    "stars": 296265,
+    "forks": 37271,
     "openIssues": 0,
-    "watchers": 1207,
+    "watchers": 1206,
     "contributors": 78,
     "commits": 31979,
     "sizeKb": 488339,
@@ -1145,15 +1145,15 @@
     "topics": [],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 127443,
-    "forks": 16572,
+    "stars": 127448,
+    "forks": 16573,
     "openIssues": 321,
     "watchers": 357,
     "contributors": 324,
-    "commits": 14627,
+    "commits": 14665,
     "sizeKb": 192384,
     "createdAt": "2025-08-09T14:03:50Z",
-    "pushedAt": "2026-12-17T04:58:39Z",
+    "pushedAt": "2026-12-17T05:32:32Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2289,88 +2289,88 @@
     ],
     "commitList": [
       {
-        "sha": "d17e22a",
-        "message": "fix(p4): pin ThingsStore v29 with the internal role and Make requests",
-        "author": "badlogic",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T04:46:14Z"
+        "sha": "0397f73",
+        "message": "feat(p4): complete session Settings and add Shelf",
+        "author": "carenthomas",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5600960?v=4",
+        "date": "2026-12-17T04:51:28Z"
       },
       {
-        "sha": "a0d4fae",
-        "message": "fix(p4): check the restore call when testing undo of a canvas erase",
-        "author": "badlogic",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T04:37:36Z"
+        "sha": "e223d44",
+        "message": "revert(p4): remove pi.dev session-start pings",
+        "author": "vegarsti",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5699893?v=4",
+        "date": "2026-12-17T05:01:46Z"
       },
       {
-        "sha": "712ed97",
-        "message": "feat(p4): run the three hot-swap lanes for changes to plugin loading, reloads or the probe",
+        "sha": "4c25f26",
+        "message": "test(p4): pins after the final review batch: ThingsStore 30's fingerprint, useLockedFields in /v1/web's names, a provider row's keyDigest, a null assertion in backup's settings, the docs worker reads recipes' shortest section (ERNDL-1844, ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T04:38:18Z"
+        "date": "2026-12-17T05:10:48Z"
       },
       {
-        "sha": "128f574",
-        "message": "test(p4): the derived set: every runtime import of another built-in by a base plugin is in its requires or in SOFT with why; the commands, mentions and backup edges classified (ERNDL-1842)",
+        "sha": "9ae4db5",
+        "message": "test(p4): a reload of the providers plugin while a key's command runs ends that request and stops the command, and its variables are followed again after it (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T04:14:38Z"
+        "date": "2026-12-17T04:18:14Z"
       },
       {
-        "sha": "2a538c8",
-        "message": "test(p4): each optional built-in switched off with others leave: the owner's page draws the shell, home and Plugins, nothing reported, and it is switched on again from its row (ERNDL-1666)",
+        "sha": "8b9df7c",
+        "message": "test(p4): design §5's worker cases: a failing key command's problem shown and cleared after a repair, the provider still available; a definition change its summary doesn't show; a route change, a model removed and Use taken back while the key's command runs (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:46:02Z"
+        "date": "2026-12-17T04:16:34Z"
       },
       {
-        "sha": "fac1ed6",
-        "message": "refactor(p4): one rule for a switch turned off (/v1's switchedOff, for the selection, the excluded names and the control plugin), one table of state words for p4 plugin on and list, the switches each turn computes once (the projection's, reported and owed from), the owed plugins published only when a debt changed (ERNDL-1666)",
+        "sha": "cdd5b82",
+        "message": "test(p4): models.json end to end: a kept provider is the thing its key names, a file's address change drops a credential signed in for the former one under the same id, the printed lines show only that an entry is set, an unreadable administrator's file at a restart holds its things (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:41:03Z"
+        "date": "2026-12-17T03:10:59Z"
       },
       {
-        "sha": "a1d0e6c",
-        "message": "test(p4): an agent turning off the harness it runs on: its call ends interrupted, is never run again and claims nothing; the owner's plugin-list says off (ERNDL-1666)",
+        "sha": "ec07387",
+        "message": "fix(p4): a stored credential's route is compared once per token and setup (the setup's index keeps it), the index has its GC case; runProgram answers a program Node refuses before it starts (a NUL in an argument) as ProgramFailed start (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:33:25Z"
+        "date": "2026-12-17T03:07:01Z"
       },
       {
-        "sha": "d2a5cc9",
-        "message": "test(p4): turning plugins off and on end to end: a fixture leaves every host and comes back, off then a restart never evaluates it, SSH's connector leaves the machines' registry and returns, pi.json's lock refused and reported live with an unreadable file keeping it, a failing page step left off_pending and counted by Apply, Backup refused locked, Preferences off quiet on server and page (ERNDL-1666)",
+        "sha": "4cab46c",
+        "message": "fix(p4): an own model list of an owner's key value or a file's key is bound to the key's identity (a digest of its text with its address, never the text), so a change elsewhere in the configuration keeps it, and the store's opening cleanup keeps it while its login is there; ModelProviderStore 20 (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:25:13Z"
+        "date": "2026-12-17T03:04:22Z"
       },
       {
-        "sha": "20f83a8",
-        "message": "test(p4): the change queue's remaining cases on p4's server: a plugin added and not applied stays for Apply, an unapplied default's removal owed, a moved folder refused in the hook, a same-position lock owing nothing, the newest pi.json generation over an app switch, the Pi's own copy switched with the shared one, a published repository counted and delivered by Apply; the startup commit before a generation queued during the load (ERNDL-1666)",
+        "sha": "2bcdc66",
+        "message": "fix(p4): the store owns a request's binding and its one retry: bound to its model's revision (stale only when that moved), resolved from the configuration now, once more when the configuration or key moved meanwhile, then key-switched; a wait ends at once when the configuration moves (a withdrawn header's variable never holds the turn); the kind makes one call. ModelProviderStore 19 (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:16:48Z"
+        "date": "2026-12-17T02:56:54Z"
       },
       {
-        "sha": "54c66f3",
-        "message": "docs(p4): turning plugins off and on is built: plugins.md says a plugin can be off (holds wait not_served, requires shapes prompts only), testing.md how a test switches plugins and the optional-off test, no stale planned labels (ERNDL-1666)",
+        "sha": "76f602b",
+        "message": "fix(p4): an added model inherits the provider's or the endpoint's API unless one is chosen, and a model naming its provider's own address or API is no route of its own, so a compatible endpoint's first model keeps its key; Add model takes images and prices and holds Add for a number that isn't one; reasoning resets to the catalog's (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:12:34Z"
+        "date": "2026-12-17T02:48:02Z"
       },
       {
-        "sha": "2065bcf",
-        "message": "feat(p4): a plugin's own view shows its switch with what locks it or why it is required, turned as on the list (the switch's row in plugin-switch.tsx, shared by both) (ERNDL-1666)",
+        "sha": "843c52c",
+        "message": "fix(p4): the Key sheet saves bound to the revision its values were read at, then to the one its own last save committed (ProviderKeys 2 answers it), so a change made elsewhere meanwhile is refused, never saved over (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:09:36Z"
+        "date": "2026-12-17T02:45:12Z"
       },
       {
-        "sha": "ac95181",
-        "message": "fix(p4): pi.json's plugins entries: each installed discovery reports the last generation again (a waiting entry applies once its plugin comes), an entry asking what a stronger source holds applies, one losing says the position in force (effective); the report and toApplyOf index once (ERNDL-1666)",
+        "sha": "f14f4b7",
+        "message": "fix(p4): an owner's or a file's key resolved through the provider's own resolver is waited for within the request's budget, so a resolver that doesn't heed it frees the provider's turn (ERNDL-1422)",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-17T03:03:41Z"
+        "date": "2026-12-17T02:43:29Z"
       }
     ],
     "activity": [
@@ -3039,13 +3039,13 @@
       },
       {
         "week": 1797120000,
-        "total": 2160,
+        "total": 2198,
         "days": [
           532,
           501,
           521,
           533,
-          73,
+          111,
           0,
           0
         ]
@@ -3150,11 +3150,11 @@
       149,
       103,
       119,
-      147,
-      95,
-      45,
-      30,
-      7,
+      158,
+      114,
+      50,
+      32,
+      8,
       30,
       23,
       70,
@@ -3241,19 +3241,19 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 396330,
-    "forks": 83229,
-    "openIssues": 10651,
+    "stars": 396329,
+    "forks": 83231,
+    "openIssues": 10641,
     "watchers": 1686,
     "contributors": 3935,
-    "commits": 144565,
+    "commits": 144596,
     "sizeKb": 23494337,
     "createdAt": "2025-11-24T10:16:47Z",
-    "pushedAt": "2026-12-17T05:10:23Z",
+    "pushedAt": "2026-12-17T05:50:31Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 490279077
+        "bytes": 490444262
       },
       {
         "name": "Swift",
@@ -3261,7 +3261,7 @@
       },
       {
         "name": "JavaScript",
-        "bytes": 12621450
+        "bytes": 12622118
       },
       {
         "name": "Kotlin",
@@ -3272,7 +3272,7 @@
         "bytes": 3134056
       }
     ],
-    "languageTotal": 552990663,
+    "languageTotal": 553156516,
     "release": {
       "tag": "v2026.12.13",
       "publishedAt": "2026-12-16T09:43:38Z",
@@ -4385,88 +4385,88 @@
     ],
     "commitList": [
       {
-        "sha": "86fcb59",
-        "message": "refactor(test): simplify plugin metadata fixtures (#207188)",
-        "author": "vincentkoc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
-        "date": "2026-12-17T05:08:21Z"
+        "sha": "51231b0",
+        "message": "refactor(doctor): share missing plugin repair test fixtures (#225636)",
+        "author": "hannesrudolph",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
+        "date": "2026-12-17T05:50:44Z"
       },
       {
-        "sha": "977dc70",
-        "message": "feat: show which HTTP headers to fill in when importing a template (#219514)",
+        "sha": "7a6941a",
+        "message": "docs(sdk): clarify support for the two harness import paths (#225147)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2026-12-17T05:50:03Z"
+      },
+      {
+        "sha": "e3b4788",
+        "message": "fix(knowledge): replace a saved claim with the user’s current statement (#225618)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2026-12-17T05:47:27Z"
+      },
+      {
+        "sha": "bc96ddd",
+        "message": "fix(talk): list enabled streaming transcription providers before first use (#222738)",
+        "author": "angristan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11699655?v=4",
+        "date": "2026-12-17T05:42:42Z"
+      },
+      {
+        "sha": "a2cedf7",
+        "message": "refactor(auto-reply): simplify session initialization and recovery tests (#225631)",
+        "author": "hannesrudolph",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
+        "date": "2026-12-17T05:41:59Z"
+      },
+      {
+        "sha": "bbd7d00",
+        "message": "test(infra): remove redundant path fixture setup (#225630)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2026-12-17T05:40:53Z"
+      },
+      {
+        "sha": "ea522b5",
+        "message": "fix(ui): keep messages visible when scrolling through long chats (#225619)",
         "author": "daniel-lxs",
         "avatarUrl": "https://avatars.githubusercontent.com/u/57051444?v=4",
-        "date": "2026-12-17T05:07:15Z"
+        "date": "2026-12-17T05:38:50Z"
       },
       {
-        "sha": "76f950e",
-        "message": "test(ui): add openHomePage to the sidebar rail dock owner mock (#225614)",
-        "author": "RomneyDa",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6581799?v=4",
-        "date": "2026-12-17T05:06:27Z"
-      },
-      {
-        "sha": "2906ecd",
-        "message": "fix: stop run-once watchers repeating after schedule edits (#225534)",
-        "author": "roboclaw-bot",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309084314?v=4",
-        "date": "2026-12-17T05:05:21Z"
-      },
-      {
-        "sha": "ec1e788",
-        "message": "fix(ui): keep new Browser tabs visible in the Chat side panel (#225125)",
-        "author": "indra622",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7467605?v=4",
-        "date": "2026-12-17T05:04:47Z"
-      },
-      {
-        "sha": "2ad2a3b",
-        "message": "test(agents): remove duplicate CLI utility purpose case (#207551)",
+        "sha": "885a531",
+        "message": "docs(sdk): identify the supported replacements for legacy channel setup (#225106)",
         "author": "vincentkoc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
-        "date": "2026-12-17T04:55:03Z"
+        "date": "2026-12-17T05:37:48Z"
       },
       {
-        "sha": "5a52ca6",
-        "message": "fix(codex): keep hosted web search enabled when a managed GitHub identity is selected (#221845)",
-        "author": "angristan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/11699655?v=4",
-        "date": "2026-12-17T04:52:06Z"
+        "sha": "63a2070",
+        "message": "fix: preserve source code in diagnostic exports (#225550)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2026-12-17T05:35:03Z"
       },
       {
-        "sha": "4db6df7",
-        "message": "fix: reduce freezes when scrolling back through long chats (#222432)",
-        "author": "angristan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/11699655?v=4",
-        "date": "2026-12-17T04:51:58Z"
+        "sha": "3fad4f8",
+        "message": "feat: add a note when approving or denying a command (#225450)",
+        "author": "daniel-lxs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57051444?v=4",
+        "date": "2026-12-17T05:33:24Z"
       },
       {
-        "sha": "d8dd26b",
-        "message": "fix(ui): show ACP models in the same chat picker tab as their provider (#223533)",
-        "author": "angristan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/11699655?v=4",
-        "date": "2026-12-17T04:51:49Z"
+        "sha": "ca0f318",
+        "message": "fix(kilocode): honor per-model reasoning effort on the wire (#225506)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2026-12-17T05:31:31Z"
       },
       {
-        "sha": "75dcb0d",
-        "message": "refactor(slack): share preview and fallback dispatch test setup (#225603)",
-        "author": "hannesrudolph",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
-        "date": "2026-12-17T04:47:40Z"
-      },
-      {
-        "sha": "861e627",
-        "message": "refactor(gateway): share automation validation and legacy job test setup (#225602)",
-        "author": "hannesrudolph",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
-        "date": "2026-12-17T04:47:16Z"
-      },
-      {
-        "sha": "7825ef1",
-        "message": "fix(cron): retain owner authority for unattended PR updates (#225521)",
-        "author": "VACInc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3279061?v=4",
-        "date": "2026-12-17T04:46:30Z"
+        "sha": "42c8ac8",
+        "message": "perf: move worktree expiry manifest checks off the Gateway thread (#225613)",
+        "author": "steipete",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58493?v=4",
+        "date": "2026-12-17T05:31:10Z"
       }
     ],
     "activity": [
@@ -5135,13 +5135,13 @@
       },
       {
         "week": 1797120000,
-        "total": 5064,
+        "total": 5099,
         "days": [
           1836,
           916,
           695,
-          1200,
-          417,
+          1205,
+          447,
           0,
           0
         ]
@@ -5193,26 +5193,26 @@
       157,
       124,
       108,
-      97,
-      110,
-      113,
+      96,
+      109,
+      111,
       102,
-      114,
+      112,
       80,
       94,
       83,
       65,
-      70,
-      83,
+      69,
+      82,
       75,
       115,
       104,
-      124,
-      138,
-      136,
-      151,
       123,
-      159,
+      135,
+      131,
+      141,
+      120,
+      158,
       145,
       113,
       122,
@@ -5241,23 +5241,23 @@
       130,
       149,
       163,
-      174,
+      177,
       187,
-      168,
-      111,
+      170,
+      113,
       121,
       114,
       108,
       119,
       105,
-      118,
+      121,
       96,
       120,
       108,
       125,
       100,
       95,
-      104,
+      125,
       108,
       112,
       122,
@@ -5343,23 +5343,23 @@
     ],
     "license": "",
     "defaultBranch": "main",
-    "stars": 273619,
-    "forks": 62446,
-    "openIssues": 56856,
+    "stars": 273636,
+    "forks": 62447,
+    "openIssues": 56865,
     "watchers": 1038,
-    "contributors": 7583,
+    "contributors": 7584,
     "commits": 90419,
     "sizeKb": 1810573,
     "createdAt": "2025-07-22T22:22:28Z",
-    "pushedAt": "2026-12-17T04:58:29Z",
+    "pushedAt": "2026-12-17T05:49:12Z",
     "languages": [
       {
         "name": "Python",
-        "bytes": 157549455
+        "bytes": 157579505
       },
       {
         "name": "TypeScript",
-        "bytes": 66014036
+        "bytes": 66010880
       },
       {
         "name": "JavaScript",
@@ -5371,10 +5371,10 @@
       },
       {
         "name": "Shell",
-        "bytes": 921552
+        "bytes": 921631
       }
     ],
-    "languageTotal": 232744649,
+    "languageTotal": 232771622,
     "release": {
       "tag": "v1.0.6",
       "publishedAt": "2026-12-16T23:03:13Z",
@@ -5825,7 +5825,7 @@
       {
         "login": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "contributions": 34751
+        "contributions": 34753
       },
       {
         "login": "kshitijk4poor",
@@ -5840,7 +5840,7 @@
       {
         "login": "c2h5oh",
         "avatarUrl": "https://avatars.githubusercontent.com/u/446070?v=4",
-        "contributions": 3535
+        "contributions": 3544
       },
       {
         "login": "ethernet8023",
@@ -5850,7 +5850,7 @@
       {
         "login": "unsupportedpastels",
         "avatarUrl": "https://avatars.githubusercontent.com/u/274530371?v=4",
-        "contributions": 2310
+        "contributions": 2312
       },
       {
         "login": "BearHuddleston",
@@ -5860,7 +5860,7 @@
       {
         "login": "alt-glitch",
         "avatarUrl": "https://avatars.githubusercontent.com/u/52913345?v=4",
-        "contributions": 1529
+        "contributions": 1532
       },
       {
         "login": "ghgoodreau",
@@ -7269,15 +7269,15 @@
     "topics": [],
     "license": "Apache-2.0",
     "defaultBranch": "main",
-    "stars": 138836,
+    "stars": 138844,
     "forks": 21967,
-    "openIssues": 31308,
+    "openIssues": 31311,
     "watchers": 670,
     "contributors": 776,
-    "commits": 15391,
+    "commits": 15395,
     "sizeKb": 836749,
     "createdAt": "2025-04-13T05:37:54Z",
-    "pushedAt": "2026-12-17T03:20:46Z",
+    "pushedAt": "2026-12-17T05:35:49Z",
     "languages": [
       {
         "name": "Rust",
@@ -7918,7 +7918,7 @@
       {
         "login": "etraut-openai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/223546144?v=4",
-        "contributions": 1278
+        "contributions": 1279
       },
       {
         "login": "bolinfest",
@@ -8413,6 +8413,34 @@
     ],
     "commitList": [
       {
+        "sha": "8815706",
+        "message": "Show numeric bounds in Code Mode tool input signatures (#68753)",
+        "author": "bz-openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/223546188?v=4",
+        "date": "2026-12-17T05:19:02Z"
+      },
+      {
+        "sha": "e6488a3",
+        "message": "Dismiss resolved subagent app sign-in prompts in the TUI (#68751)",
+        "author": "etraut-openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/223546144?v=4",
+        "date": "2026-12-17T05:03:39Z"
+      },
+      {
+        "sha": "02e5ed4",
+        "message": "Remove the opt-in TUI session recorder (#68750)",
+        "author": "etraut-openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/223546144?v=4",
+        "date": "2026-12-17T05:03:07Z"
+      },
+      {
+        "sha": "8c5441c",
+        "message": "Skip Bash highlighting for TUI commands with long tokens (#68748)",
+        "author": "etraut-openai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/223546144?v=4",
+        "date": "2026-12-17T04:59:44Z"
+      },
+      {
         "sha": "fc20a54",
         "message": "Format GPT model names consistently across the TUI (#68734)",
         "author": "etraut-openai",
@@ -8467,34 +8495,6 @@
         "author": "bc-openai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/185964850?v=4",
         "date": "2026-12-17T00:38:30Z"
-      },
-      {
-        "sha": "b0261d9",
-        "message": "Support sharing model requests and responses with CLI bug reports (#68699)",
-        "author": "thorvald-oai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/263726075?v=4",
-        "date": "2026-12-17T00:23:00Z"
-      },
-      {
-        "sha": "ded61a0",
-        "message": "Keep the persistent goal timer aligned when paging in the TUI (#68698)",
-        "author": "etraut-openai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/223546144?v=4",
-        "date": "2026-12-17T00:21:07Z"
-      },
-      {
-        "sha": "6cabb05",
-        "message": "Add `--forced-login-method` to `codex app-server` (#68696)",
-        "author": "bc-openai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/185964850?v=4",
-        "date": "2026-12-17T00:04:50Z"
-      },
-      {
-        "sha": "5542092",
-        "message": "Support persistent Guardian v3 shadow reviews (#68695)",
-        "author": "felixxia-oai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/288149840?v=4",
-        "date": "2026-12-17T00:04:11Z"
       }
     ],
     "activity": [
@@ -9163,13 +9163,13 @@
       },
       {
         "week": 1797120000,
-        "total": 250,
+        "total": 254,
         "days": [
           22,
           68,
           71,
           73,
-          16,
+          20,
           0,
           0
         ]
@@ -9276,8 +9276,8 @@
       66,
       53,
       48,
-      55,
-      40,
+      56,
+      43,
       23,
       27,
       52,
@@ -9357,13 +9357,13 @@
     "topics": [],
     "license": "",
     "defaultBranch": "main",
-    "stars": 159475,
-    "forks": 24765,
-    "openIssues": 12446,
-    "watchers": 929,
+    "stars": 159476,
+    "forks": 24764,
+    "openIssues": 12450,
+    "watchers": 928,
     "contributors": 60,
     "commits": 1292,
-    "sizeKb": 40986,
+    "sizeKb": 40974,
     "createdAt": "2025-02-22T17:41:21Z",
     "pushedAt": "2026-12-17T04:45:04Z",
     "languages": [
@@ -11245,15 +11245,15 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 86544,
+    "stars": 86545,
     "forks": 12280,
-    "openIssues": 1072,
+    "openIssues": 1073,
     "watchers": 335,
     "contributors": 769,
-    "commits": 5400,
+    "commits": 5401,
     "sizeKb": 126237,
     "createdAt": "2025-05-07T02:50:19Z",
-    "pushedAt": "2026-12-17T03:45:08Z",
+    "pushedAt": "2026-12-17T05:26:49Z",
     "languages": [
       {
         "name": "Python",
@@ -11430,13 +11430,13 @@
         "contributions": 28
       },
       {
-        "login": "nankingjing",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/76432572?v=4",
-        "contributions": 27
-      },
-      {
         "login": "he-yufeng",
         "avatarUrl": "https://avatars.githubusercontent.com/u/40085740?v=4",
+        "contributions": 28
+      },
+      {
+        "login": "nankingjing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76432572?v=4",
         "contributions": 27
       },
       {
@@ -11807,6 +11807,13 @@
     ],
     "commitList": [
       {
+        "sha": "2c0d1cb",
+        "message": "fix(workspace): reload text for late changes (#9335)",
+        "author": "he-yufeng",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40085740?v=4",
+        "date": "2026-12-17T05:26:49Z"
+      },
+      {
         "sha": "0321777",
         "message": "feat(extensions): add opt-in registry capability lookup and TestRegistry (#9374)",
         "author": "liaopinghua",
@@ -11882,13 +11889,6 @@
         "author": "BlueX888",
         "avatarUrl": "https://avatars.githubusercontent.com/u/140241684?v=4",
         "date": "2026-12-16T23:32:29Z"
-      },
-      {
-        "sha": "134d9c8",
-        "message": "fix(skills): keep a UTF-8 BOM out of image and video prompts (#9146)",
-        "author": "Twiink",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/154496350?v=4",
-        "date": "2026-12-16T23:31:39Z"
       }
     ],
     "activity": [
@@ -12557,13 +12557,13 @@
       },
       {
         "week": 1797120000,
-        "total": 96,
+        "total": 97,
         "days": [
           38,
           13,
           21,
           12,
-          12,
+          13,
           0,
           0
         ]
@@ -12679,7 +12679,7 @@
       47,
       58,
       27,
-      25,
+      26,
       54,
       64,
       56,
