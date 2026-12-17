@@ -140,6 +140,9 @@ export const profile: Profile = {
       'dsh-acp-adapter': {
         description: '面向企业内模型访问受限、需要复用已采购编程产品（如 Devin）的场景，通过 ACP 协议将 Agent 接入 DeepSeek Harness，把分散的工作流程整合到统一工作台，并通过 Agent Loop 的钩子函数接入本地 AI 记忆等通用能力。',
       },
+      'carton-bot': {
+        description: '在本机跟踪多个 Agent 并行执行的任务。可以在对话中发起巡检或设置定时任务，在工作网络图上对比执行轨迹，查看每一步调用了哪些工具，出错时直接定位到对应的日志。',
+      },
       'dsh-agent-teams-office': {
         description: '为 DeepSeek Harness 的 Agent Teams 功能提供 3D 与像素风的办公室展示，动画由真实消息与任务事件驱动。',
       },
