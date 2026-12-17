@@ -27,9 +27,12 @@ interface GitHubRepository {
 }
 interface GitHubRelease {
   tag_name?: string
-  name?: string | null
   published_at?: string | null
   prerelease?: boolean
+}
+interface ReleasePage {
+  totalCount: number
+  nodes: { tagName: string; name: string | null; publishedAt: string | null; isPrerelease: boolean; isDraft: boolean }[]
 }
 interface GitHubContributor { login?: string; avatar_url?: string; contributions: number }
 interface GitHubCommit { sha?: string; message?: string; author?: string; avatar_url?: string; name?: string; date?: string }
@@ -41,33 +44,55 @@ export const CONTRIBUTOR_SAMPLE = 100
 export const RELEASE_SAMPLE = 100
 export const COMMIT_SAMPLE = 12
 
-export function gh(args: string[]): string {
-  return execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 30_000 })
-}
-
-/** 同步等待：统计类接口首次请求会让 GitHub 现场计算，需要隔几秒重试。 */
+/** 同步等待：为统计计算和短暂的上游故障留出恢复时间。 */
 function sleepSync(ms: number) {
   Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms)
 }
 
+/** 只重试临时故障，权限、限流和其他 4xx 立即交给调用方处理。 */
+function request<T>(
+  args: string[],
+  parse: (out: string) => T,
+  { label = args[1], onNotFound }: { label?: string; onNotFound?: () => T } = {},
+): T {
+  const retries = 2
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      const out = execFileSync('gh', args, {
+        encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'],
+      })
+      return parse(out)
+    } catch (error) {
+      const details = error as { stderr?: unknown; code?: string }
+      const stderr = String(details.stderr ?? '')
+      const status = stderr.match(/HTTP (\d{3})/)?.[1]
+      if (onNotFound && status === '404') return onNotFound()
+      // 只输出接口与状态，避免错误正文或签名 URL 被带进 Actions 日志。
+      const timeout = details.code === 'ETIMEDOUT' || /timeout|timed out/i.test(stderr)
+      const network = /\bEOF\b|connection reset|connection refused|broken pipe|no such host/i.test(stderr)
+      const invalid = error instanceof SyntaxError
+      const reason = status ?? (timeout ? 'timeout' : network ? 'network' : invalid ? 'invalid JSON' : 'CLI error')
+      const message = `GitHub API failed: ${label} (${reason})`
+      const transient = status ? status.startsWith('5') : timeout || network || invalid
+      if (!transient || attempt >= retries) throw new Error(message)
+      console.warn(`${message}, retrying (${attempt + 1}/${retries})`)
+      sleepSync(1000 * 2 ** attempt)
+    }
+  }
+}
+
+export function gh(args: string[]): string {
+  return request(args, (out) => out)
+}
+
 /** 普通接口失败必须中止同步，不能把限流或断网当成合法的空数据。 */
 export function readApi<T = unknown>(path: string, jq?: string, { allowNotFound = false } = {}): T | null {
-  try {
-    const args = ['api', path]
-    if (jq) args.push('--jq', jq)
-    // 发布列表这类响应体很容易超过 execFileSync 默认的 1MB 上限，直接放开。
-    const out = execFileSync('gh', args, {
-      encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 30_000, stdio: ['ignore', 'pipe', 'pipe'],
-    })
-    // 列表及统计接口的 204 没有正文，代表确实无数据。
-    return (out.trim() ? JSON.parse(out) : []) as T
-  } catch (error) {
-    const details = error as { stderr?: unknown; code?: string }
-    const status = String(details.stderr ?? '').match(/HTTP (\d{3})/)?.[1]
-    if (allowNotFound && status === '404') return null
-    // 只输出路径与状态，避免错误正文或签名 URL 被带进 Actions 日志。
-    throw new Error(`GitHub API failed: ${path} (${status ?? (details.code === 'ETIMEDOUT' ? 'timeout' : 'network or invalid JSON')})`)
-  }
+  const args = ['api', path]
+  if (jq) args.push('--jq', jq)
+  // 列表及统计接口的 204 没有正文，代表确实无数据。
+  return request<T | null>(args, (out) => out.trim() ? JSON.parse(out) : [], {
+    onNotFound: allowNotFound ? () => null : undefined,
+  })
 }
 
 /** 统计接口在仓库首次被访问时返回 202 + 空对象 `{}`，只有数组才算计算完成；放弃时明确告警，避免日历静默变空。 */
@@ -174,24 +199,42 @@ export function contributorList(fullName: string): RepoSnapshot['contributorList
   return contributors.length > 0 ? contributors : null
 }
 
-/** 最近若干次发布（含预览版），按发布时间倒序；中位间隔在渲染时算。 */
-export function releaseList(fullName: string): RepoSnapshot['releases'] {
-  // 只保留展示需要的字段，避免整段 release 正文进入仓库里的 JSON 快照。
-  const list = readApi<GitHubRelease[]>(
-    `repos/${fullName}/releases?per_page=${RELEASE_SAMPLE}`,
-    '[.[] | {tag_name, name, published_at, prerelease}]',
-  )
-  if (!Array.isArray(list)) throw new Error(`invalid releases: ${fullName}`)
-  const releases = list
-    .filter((entry) => entry && entry.published_at)
-    .map((entry) => ({
-      tag: entry.tag_name ?? '',
-      name: (entry.name ?? '').trim(),
-      publishedAt: entry.published_at ?? '',
-      prerelease: Boolean(entry.prerelease),
-    }))
-    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
-  return releases.length > 0 ? releases : null
+/** REST 的 --jq 在下载后才过滤。用 GraphQL 在服务端跳过发布正文与附件，同时取总数。 */
+export function releaseHistory(fullName: string): Pick<RepoSnapshot, 'releases' | 'releaseCount'> {
+  const [owner, name] = fullName.split('/')
+  const query = `query($owner: String!, $name: String!) {
+    repository(owner: $owner, name: $name) {
+      releases(first: ${RELEASE_SAMPLE}, orderBy: {field: CREATED_AT, direction: DESC}) {
+        totalCount
+        nodes { tagName name publishedAt isPrerelease isDraft }
+      }
+    }
+  }`
+  type ReleaseQuery = { errors?: unknown[]; data: { repository: { releases: ReleasePage } } }
+  const result = request<ReleaseQuery>([
+    'api', 'graphql', '-f', `query=${query}`, '-f', `owner=${owner}`, '-f', `name=${name}`,
+  ], JSON.parse, { label: `releases for ${fullName}` })
+  const page = result?.data?.repository?.releases
+  // GraphQL 可能同时返回部分数据和错误，不能用不完整的列表覆盖快照。
+  if (result?.errors?.length || !page || !Array.isArray(page.nodes)
+    || !Number.isSafeInteger(page.totalCount) || page.nodes.length !== Math.min(page.totalCount, RELEASE_SAMPLE)) {
+    throw new Error(`invalid releases: ${fullName}`)
+  }
+  const releases = []
+  for (const entry of page.nodes) {
+    if (typeof entry?.isDraft !== 'boolean' || typeof entry.isPrerelease !== 'boolean'
+      || typeof entry.tagName !== 'string' || (entry.name !== null && typeof entry.name !== 'string')
+      || (entry.publishedAt !== null && typeof entry.publishedAt !== 'string')) {
+      throw new Error(`invalid release: ${fullName}`)
+    }
+    if (entry.isDraft || !entry.publishedAt) continue
+    releases.push({
+      tag: entry.tagName, name: (entry.name ?? '').trim(),
+      publishedAt: entry.publishedAt, prerelease: entry.isPrerelease,
+    })
+  }
+  releases.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
+  return { releaseCount: page.totalCount, releases: releases.length > 0 ? releases : null }
 }
 
 /** 默认分支上的最近提交，作者取提交者账号，未关联账号时退回提交里的署名。 */
@@ -220,7 +263,7 @@ export function collectRepo(fullName: string, previous?: Pick<RepoSnapshot, 'act
   if (!allLanguages || Array.isArray(allLanguages) || typeof allLanguages !== 'object') {
     throw new Error(`invalid languages: ${fullName}`)
   }
-  const releases = releaseList(fullName)
+  const history = releaseHistory(fullName)
   return {
     fullName: repo.full_name,
     name: repo.name,
@@ -245,9 +288,7 @@ export function collectRepo(fullName: string, previous?: Pick<RepoSnapshot, 'act
     languages: topLanguages(allLanguages),
     languageTotal: Object.values(allLanguages).reduce((sum, bytes) => sum + bytes, 0),
     release: latestRelease(fullName),
-    // 只有存在发布时才多花一次请求去取总数。
-    releaseCount: releases ? totalCount(`repos/${fullName}/releases?per_page=1`) : 0,
-    releases,
+    ...history,
     contributorList: contributorList(fullName),
     commitList: recentCommits(fullName),
     activity: activityWindow(fullName, repo.created_at, previous?.activity),
