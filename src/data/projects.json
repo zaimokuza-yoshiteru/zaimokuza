@@ -24,28 +24,28 @@
     "watchers": 0,
     "contributors": 7,
     "commits": 494,
-    "sizeKb": 17718,
+    "sizeKb": 17766,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-16T20:08:43Z",
+    "pushedAt": "2026-12-17T05:09:03Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 9562292
+        "bytes": 9718436
       },
       {
         "name": "JavaScript",
-        "bytes": 100136
+        "bytes": 100742
       },
       {
         "name": "CSS",
-        "bytes": 54874
+        "bytes": 56623
       },
       {
         "name": "PowerShell",
         "bytes": 23065
       }
     ],
-    "languageTotal": 9744680,
+    "languageTotal": 9903179,
     "release": {
       "tag": "v0.3.0-rc.3.1",
       "publishedAt": "2026-12-16T18:55:58Z",
@@ -1116,10 +1116,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 1,
-    "commits": 14,
+    "commits": 16,
     "sizeKb": 16781,
     "createdAt": "2026-12-12T12:13:46Z",
-    "pushedAt": "2026-12-14T09:36:29Z",
+    "pushedAt": "2026-12-17T05:08:24Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -1146,6 +1146,20 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "4c7d992",
+        "message": "Refresh README with desktop workspace screenshots and guided examples",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-17T05:08:31Z"
+      },
+      {
+        "sha": "10c86c3",
+        "message": "Add per-flow collection filters, simplify settings navigation and improve companion behavior on macOS",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-16T14:05:03Z"
+      },
       {
         "sha": "52992c3",
         "message": "Add code-managed schedules, task history and diagnostics, and refine desktop navigation",
@@ -1215,32 +1229,18 @@
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
         "date": "2026-12-13T07:40:28Z"
-      },
-      {
-        "sha": "7c1ec05",
-        "message": "Build the TypeScript workspace, multi-trace dashboard and Windows CI",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-13T07:37:41Z"
-      },
-      {
-        "sha": "6708194",
-        "message": "Smooth the peeking bot outline and remove head vertices",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-12T12:31:55Z"
       }
     ],
     "activity": [
       {
         "week": 1797120000,
-        "total": 11,
+        "total": 13,
         "days": [
           8,
           3,
           0,
-          0,
-          0,
+          1,
+          1,
           0,
           0
         ]
@@ -1341,6 +1341,7 @@
       0,
       0,
       0,
+      1,
       0,
       0,
       0,
@@ -1355,8 +1356,7 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
       0,
       0,
       0,
@@ -2008,10 +2008,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 87,
-    "sizeKb": 1560,
+    "commits": 91,
+    "sizeKb": 1569,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-16T05:57:11Z",
+    "pushedAt": "2026-12-17T05:09:12Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2042,7 +2042,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 65
+        "contributions": 66
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2051,6 +2051,34 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "5256053",
+        "message": "Merge pull request #4 from zaimokuza-yoshiteru/codex/fix-repo-sync",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-17T05:09:11Z"
+      },
+      {
+        "sha": "829127d",
+        "message": "Add the Chinese homepage description for carton-bot",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-17T05:02:55Z"
+      },
+      {
+        "sha": "f248b0c",
+        "message": "Fetch release metadata via GraphQL and retry temporary GitHub failures",
+        "author": "zaimokuza-yoshiteru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
+        "date": "2026-12-17T05:02:55Z"
+      },
+      {
+        "sha": "8dfb4d8",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-16T21:03:54Z"
+      },
       {
         "sha": "ddbe14b",
         "message": "Refresh repository snapshots",
@@ -2106,34 +2134,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-11-28T07:47:29Z"
-      },
-      {
-        "sha": "0f140aa",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-11-21T07:05:45Z"
-      },
-      {
-        "sha": "e0bc501",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-11-14T06:20:57Z"
-      },
-      {
-        "sha": "a7a3626",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-11-13T06:44:00Z"
-      },
-      {
-        "sha": "8b496a7",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-10-28T05:41:57Z"
       }
     ],
     "activity": [
@@ -2386,13 +2386,13 @@
       },
       {
         "week": 1797120000,
-        "total": 3,
+        "total": 6,
         "days": [
           0,
           1,
           1,
-          1,
-          0,
+          2,
+          2,
           0,
           0
         ]
@@ -2492,7 +2492,7 @@
       2,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -2508,7 +2508,7 @@
       0,
       0,
       0,
-      0,
+      2,
       0,
       0,
       0,
