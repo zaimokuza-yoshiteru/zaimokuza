@@ -20,17 +20,17 @@
     "defaultBranch": "main",
     "stars": 35,
     "forks": 13,
-    "openIssues": 2,
+    "openIssues": 0,
     "watchers": 0,
     "contributors": 7,
-    "commits": 522,
-    "sizeKb": 18494,
+    "commits": 541,
+    "sizeKb": 19689,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-17T18:25:34Z",
+    "pushedAt": "2026-12-18T17:17:19Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 9831035
+        "bytes": 9890672
       },
       {
         "name": "JavaScript",
@@ -38,7 +38,7 @@
       },
       {
         "name": "CSS",
-        "bytes": 56703
+        "bytes": 59418
       },
       {
         "name": "PowerShell",
@@ -49,14 +49,26 @@
         "bytes": 5205
       }
     ],
-    "languageTotal": 10025150,
+    "languageTotal": 10087502,
     "release": {
-      "tag": "v0.3.0-rc.4.1",
-      "publishedAt": "2026-12-17T17:45:07Z",
+      "tag": "v0.3.0-rc.4.3",
+      "publishedAt": "2026-12-18T14:14:55Z",
       "prerelease": true
     },
-    "releaseCount": 91,
+    "releaseCount": 93,
     "releases": [
+      {
+        "tag": "v0.3.0-rc.4.3",
+        "name": "v0.3.0-rc.4.3",
+        "publishedAt": "2026-12-18T14:14:55Z",
+        "prerelease": true
+      },
+      {
+        "tag": "v0.3.0-rc.4.2",
+        "name": "v0.3.0-rc.4.2",
+        "publishedAt": "2026-12-18T10:53:53Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.3.0-rc.4.1",
         "name": "v0.3.0-rc.4.1",
@@ -608,7 +620,7 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 497
+        "contributions": 516
       },
       {
         "login": "cartecho",
@@ -638,88 +650,88 @@
     ],
     "commitList": [
       {
-        "sha": "1674bee",
-        "message": "Merge pull request #154 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "411aedb",
+        "message": "Merge pull request #160 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T18:25:34Z"
+        "date": "2026-12-18T15:49:00Z"
       },
       {
-        "sha": "a47e5d3",
-        "message": "Merge pull request #153 from zaimokuza-yoshiteru/codex/install-guide-rc-4-1",
+        "sha": "9797889",
+        "message": "Merge pull request #159 from zaimokuza-yoshiteru/codex/install-guide-rc-4-3",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T18:04:02Z"
+        "date": "2026-12-18T15:23:49Z"
       },
       {
-        "sha": "570cea3",
-        "message": "docs: update installation guides for 0.3.0-rc.4.1",
+        "sha": "dae18a3",
+        "message": "docs: recommend the verified 0.3.0-rc.4.3 release in both install guides",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T17:47:02Z"
+        "date": "2026-12-18T15:09:34Z"
       },
       {
-        "sha": "2b4082b",
-        "message": "Merge pull request #152 from zaimokuza-yoshiteru/codex/prepare-rc-4-1",
+        "sha": "59fd38c",
+        "message": "Merge pull request #158 from zaimokuza-yoshiteru/codex/prepare-rc-4-3",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T17:11:19Z"
+        "date": "2026-12-18T13:39:23Z"
       },
       {
-        "sha": "983f568",
-        "message": "fix: verify preset-scoped native shell providers for Forge refresh",
+        "sha": "9bf8d4a",
+        "message": "chore: prepare ACP adapter 0.3.0-rc.4.3 for DSH RC.4",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T16:51:19Z"
+        "date": "2026-12-18T13:18:03Z"
       },
       {
-        "sha": "2c1cd40",
-        "message": "docs: prepare the 0.3.0-rc.4.1 release and upgrade guidance",
+        "sha": "4a11dc0",
+        "message": "build: audit Agent icons during ACP Registry sync and replay frozen checks offline",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T16:25:37Z"
+        "date": "2026-12-18T13:18:03Z"
       },
       {
-        "sha": "8ea16fe",
-        "message": "chore: target DSH 0.3.0-rc.4 and cover Bash calls without descriptions",
+        "sha": "c1b7a8a",
+        "message": "feat: refresh Agent artwork and document its sources with light README previews",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T16:25:37Z"
+        "date": "2026-12-18T13:18:03Z"
       },
       {
-        "sha": "4e43535",
-        "message": "fix: confirm the original ACP model before retrying an unsent message",
+        "sha": "359db09",
+        "message": "Merge pull request #157 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T16:25:37Z"
+        "date": "2026-12-18T12:16:54Z"
       },
       {
-        "sha": "6788474",
-        "message": "refactor: retire the standalone ACP preset and its compatibility switch",
+        "sha": "5a7be8f",
+        "message": "Merge pull request #156 from zaimokuza-yoshiteru/codex/install-guide-rc-4-2",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T16:07:58Z"
+        "date": "2026-12-18T11:54:17Z"
       },
       {
-        "sha": "e9a1712",
-        "message": "Merge pull request #148 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "69a6b2d",
+        "message": "docs: recommend the verified 0.3.0-rc.4.2 release in both install guides",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T12:38:29Z"
+        "date": "2026-12-18T11:24:12Z"
       },
       {
-        "sha": "3ed5bd7",
-        "message": "docs: update installation guides for 0.3.0-rc.3.2 (#150)",
+        "sha": "94d7dcf",
+        "message": "Merge pull request #155 from zaimokuza-yoshiteru/codex/prepare-rc-4-2",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T09:59:17Z"
+        "date": "2026-12-18T10:24:55Z"
       },
       {
-        "sha": "9266904",
-        "message": "Merge pull request #149 from zaimokuza-yoshiteru/codex/prepare-rc-3-2",
+        "sha": "222be95",
+        "message": "docs: illustrate ACP sessions and make DSH the primary install and update path",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T08:32:33Z"
+        "date": "2026-12-18T10:04:16Z"
       }
     ],
     "activity": [
@@ -933,14 +945,14 @@
       },
       {
         "week": 1797120000,
-        "total": 57,
+        "total": 69,
         "days": [
           9,
           6,
           6,
           9,
           21,
-          6,
+          18,
           0
         ]
       }
@@ -1082,14 +1094,14 @@
       1,
       2,
       4,
-      7,
+      10,
+      6,
+      2,
+      2,
+      0,
       4,
-      0,
       1,
-      0,
-      1,
-      1,
-      1,
+      2,
       1,
       1,
       1,
@@ -2024,10 +2036,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 94,
-    "sizeKb": 1642,
+    "commits": 95,
+    "sizeKb": 1650,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-17T17:55:58Z",
+    "pushedAt": "2026-12-18T05:20:44Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2058,7 +2070,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 69
+        "contributions": 70
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2067,6 +2079,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "ca9decc",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-18T05:20:43Z"
+      },
       {
         "sha": "e21190c",
         "message": "Refresh repository snapshots",
@@ -2143,13 +2162,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-12-10T02:59:53Z"
-      },
-      {
-        "sha": "1478492",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-08T23:33:19Z"
       }
     ],
     "activity": [
@@ -2402,14 +2414,14 @@
       },
       {
         "week": 1797120000,
-        "total": 9,
+        "total": 10,
         "days": [
           0,
           1,
           1,
           2,
           5,
-          0,
+          1,
           0
         ]
       }
@@ -2540,7 +2552,7 @@
       0,
       0,
       2,
-      1,
+      2,
       2,
       0,
       0,
