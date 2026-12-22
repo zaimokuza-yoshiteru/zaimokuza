@@ -19,14 +19,14 @@
     "license": "MIT",
     "defaultBranch": "main",
     "stars": 35,
-    "forks": 14,
+    "forks": 15,
     "openIssues": 3,
     "watchers": 0,
     "contributors": 7,
     "commits": 568,
-    "sizeKb": 20375,
+    "sizeKb": 19096,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-21T10:57:57Z",
+    "pushedAt": "2026-12-22T19:06:59Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -51,12 +51,18 @@
     ],
     "languageTotal": 10201828,
     "release": {
-      "tag": "v0.3.0-rc.4.5",
-      "publishedAt": "2026-12-21T09:43:00Z",
+      "tag": "v0.3.0-rc.4.6",
+      "publishedAt": "2026-12-22T19:04:48Z",
       "prerelease": true
     },
-    "releaseCount": 95,
+    "releaseCount": 96,
     "releases": [
+      {
+        "tag": "v0.3.0-rc.4.6",
+        "name": "v0.3.0-rc.4.6",
+        "publishedAt": "2026-12-22T19:04:48Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.3.0-rc.4.5",
         "name": "v0.3.0-rc.4.5",
@@ -2087,10 +2093,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 102,
-    "sizeKb": 1627,
+    "commits": 103,
+    "sizeKb": 1634,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-21T21:04:12Z",
+    "pushedAt": "2026-12-22T06:43:13Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2121,7 +2127,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 77
+        "contributions": 78
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2130,6 +2136,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "9da6e76",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-22T06:43:12Z"
+      },
       {
         "sha": "b3174aa",
         "message": "Refresh repository snapshots",
@@ -2206,16 +2219,22 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-12-17T05:10:42Z"
-      },
-      {
-        "sha": "5256053",
-        "message": "Merge pull request #4 from zaimokuza-yoshiteru/codex/fix-repo-sync",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T05:09:11Z"
       }
     ],
     "activity": [
+      {
+        "week": 1785628800,
+        "total": 3,
+        "days": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
       {
         "week": 1786233600,
         "total": 1,
@@ -2465,11 +2484,11 @@
       },
       {
         "week": 1797724800,
-        "total": 4,
+        "total": 5,
         "days": [
           2,
           2,
-          0,
+          1,
           0,
           0,
           0,
@@ -2532,7 +2551,7 @@
       0,
       2,
       2,
-      1,
+      2,
       0,
       0,
       0,
