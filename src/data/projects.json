@@ -20,7 +20,7 @@
     "defaultBranch": "main",
     "stars": 35,
     "forks": 14,
-    "openIssues": 4,
+    "openIssues": 3,
     "watchers": 0,
     "contributors": 7,
     "commits": 568,
@@ -2087,10 +2087,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 101,
-    "sizeKb": 1695,
+    "commits": 102,
+    "sizeKb": 1627,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-21T05:38:56Z",
+    "pushedAt": "2026-12-21T21:04:12Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2121,7 +2121,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 76
+        "contributions": 77
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2130,6 +2130,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "b3174aa",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-21T21:04:10Z"
+      },
       {
         "sha": "18d9a56",
         "message": "Refresh repository snapshots",
@@ -2206,13 +2213,6 @@
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
         "date": "2026-12-17T05:09:11Z"
-      },
-      {
-        "sha": "829127d",
-        "message": "Add the Chinese homepage description for carton-bot",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-17T05:02:55Z"
       }
     ],
     "activity": [
@@ -2465,10 +2465,10 @@
       },
       {
         "week": 1797724800,
-        "total": 3,
+        "total": 4,
         "days": [
           2,
-          1,
+          2,
           0,
           0,
           0,
@@ -2523,7 +2523,7 @@
       2,
       1,
       0,
-      0,
+      1,
       0,
       0,
       0,
