@@ -20,17 +20,17 @@
     "defaultBranch": "main",
     "stars": 35,
     "forks": 15,
-    "openIssues": 3,
+    "openIssues": 2,
     "watchers": 0,
-    "contributors": 7,
-    "commits": 568,
-    "sizeKb": 19096,
+    "contributors": 8,
+    "commits": 580,
+    "sizeKb": 19100,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-22T19:06:59Z",
+    "pushedAt": "2026-12-22T20:44:55Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 10004518
+        "bytes": 10121380
       },
       {
         "name": "JavaScript",
@@ -38,7 +38,7 @@
       },
       {
         "name": "CSS",
-        "bytes": 59898
+        "bytes": 60002
       },
       {
         "name": "PowerShell",
@@ -49,7 +49,7 @@
         "bytes": 5205
       }
     ],
-    "languageTotal": 10201828,
+    "languageTotal": 10318794,
     "release": {
       "tag": "v0.3.0-rc.4.6",
       "publishedAt": "2026-12-22T19:04:48Z",
@@ -638,7 +638,7 @@
       {
         "login": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "contributions": 542
+        "contributions": 553
       },
       {
         "login": "cartecho",
@@ -668,88 +668,88 @@
     ],
     "commitList": [
       {
-        "sha": "4378d31",
-        "message": "Merge pull request #173 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "62b3bd0",
+        "message": "Merge pull request #178 from zaimokuza-yoshiteru/0.3.0-alpha",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T10:57:57Z"
+        "date": "2026-12-22T20:44:55Z"
       },
       {
-        "sha": "b48c814",
-        "message": "Merge pull request #172 from zaimokuza-yoshiteru/codex/install-guide-rc-4-5",
+        "sha": "9fb5b3b",
+        "message": "Merge main into 0.3.0-alpha to synchronize release history for v0.3.0-rc.4.6",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T09:55:29Z"
+        "date": "2026-12-22T20:23:21Z"
       },
       {
-        "sha": "eb2ff63",
-        "message": "docs: point both installation guides to published 0.3.0-rc.4.5",
+        "sha": "87c6aa7",
+        "message": "Merge pull request #177 from zaimokuza-yoshiteru/codex/install-guide-rc-4-6",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T09:46:02Z"
+        "date": "2026-12-22T20:01:00Z"
       },
       {
-        "sha": "dca21a5",
-        "message": "Merge pull request #171 from zaimokuza-yoshiteru/codex/prepare-rc-4-5",
+        "sha": "f248e76",
+        "message": "docs: point both installation guides to published 0.3.0-rc.4.6",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T08:45:08Z"
+        "date": "2026-12-22T19:07:36Z"
       },
       {
-        "sha": "c9e64ef",
-        "message": "chore(release): prepare 0.3.0-rc.4.5 for DSH 0.3.0-rc.4",
+        "sha": "c7f8ffe",
+        "message": "Merge pull request #176 from zaimokuza-yoshiteru/codex/prepare-rc-4-6",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T08:25:22Z"
+        "date": "2026-12-22T17:04:18Z"
       },
       {
-        "sha": "3b77bc2",
-        "message": "feat(diagnostics): report Antigravity schema size and eager hints (#166)",
+        "sha": "1dec2d5",
+        "message": "chore(release): prepare 0.3.0-rc.4.6 for DSH 0.3.0-rc.4",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T08:02:31Z"
+        "date": "2026-12-22T15:53:11Z"
       },
       {
-        "sha": "f2208cf",
-        "message": "fix(codex): explain empty turns after repeated Guardian denials (#165)",
+        "sha": "fb41c4c",
+        "message": "fix(accounts): prioritize exhausted limits and show time zones and refresh controls (#165)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T08:02:31Z"
+        "date": "2026-12-22T14:49:01Z"
       },
       {
-        "sha": "7f55152",
-        "message": "fix(accounts): keep manual results scoped to the open panel and verify renamed launchers (#162)",
+        "sha": "85471c3",
+        "message": "fix(acp): surface scoped provider errors and retry times without exposing diagnostics (#165)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T08:02:31Z"
+        "date": "2026-12-22T14:49:01Z"
       },
       {
-        "sha": "4cc349a",
-        "message": "Merge contributor PR #162 into the local account follow-up",
+        "sha": "e47f768",
+        "message": "fix(codex): explain repeated Guardian denials on opaque internal errors (#165)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T07:38:22Z"
+        "date": "2026-12-22T10:41:25Z"
       },
       {
-        "sha": "4c7b85a",
-        "message": "Merge pull request #170 from zaimokuza-yoshiteru/0.3.0-alpha",
+        "sha": "2ca363d",
+        "message": "fix(approvals): summarize sandbox patch requests without automatic grants (#175)",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T06:45:24Z"
+        "date": "2026-12-22T10:41:15Z"
       },
       {
-        "sha": "8bd8424",
-        "message": "Merge pull request #169 from zaimokuza-yoshiteru/codex/install-guide-rc-4-4",
+        "sha": "2133b4c",
+        "message": "fix(accounts): confirm inferred launchers and isolate manual checks across profile changes",
         "author": "zaimokuza-yoshiteru",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T06:22:15Z"
+        "date": "2026-12-22T10:28:57Z"
       },
       {
-        "sha": "2384009",
-        "message": "docs: point both installation guides to published 0.3.0-rc.4.4",
-        "author": "zaimokuza-yoshiteru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/43027054?v=4",
-        "date": "2026-12-21T06:10:12Z"
+        "sha": "8da8f38",
+        "message": "fix(accounts): query bound launchers when the account panel opens",
+        "author": "ligeng",
+        "avatarUrl": "",
+        "date": "2026-12-21T14:05:39Z"
       }
     ],
     "activity": [
@@ -976,12 +976,12 @@
       },
       {
         "week": 1797724800,
-        "total": 17,
+        "total": 25,
         "days": [
           0,
-          17,
-          0,
-          0,
+          18,
+          6,
+          1,
           0,
           0,
           0
@@ -1035,7 +1035,7 @@
       0,
       3,
       2,
-      7,
+      8,
       7,
       10,
       14,
@@ -1055,16 +1055,16 @@
       3,
       5,
       5,
-      6,
+      9,
       8,
       4,
       1,
+      6,
       4,
-      3,
       7,
       2,
       0,
-      1,
+      2,
       0,
       0,
       1,
@@ -2093,10 +2093,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 103,
-    "sizeKb": 1634,
+    "commits": 104,
+    "sizeKb": 1642,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-22T06:43:13Z",
+    "pushedAt": "2026-12-22T19:19:21Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2127,7 +2127,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 78
+        "contributions": 79
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2136,6 +2136,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "58cb440",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2026-12-22T19:19:20Z"
+      },
       {
         "sha": "9da6e76",
         "message": "Refresh repository snapshots",
@@ -2212,13 +2219,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-12-17T05:51:05Z"
-      },
-      {
-        "sha": "4977592",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-17T05:10:42Z"
       }
     ],
     "activity": [
@@ -2484,11 +2484,11 @@
       },
       {
         "week": 1797724800,
-        "total": 5,
+        "total": 6,
         "days": [
           2,
           2,
-          1,
+          2,
           0,
           0,
           0,
@@ -2564,7 +2564,7 @@
       3,
       1,
       3,
-      1,
+      2,
       0,
       0,
       0,
