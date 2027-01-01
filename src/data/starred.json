@@ -15,23 +15,23 @@
     ],
     "license": "MIT",
     "defaultBranch": "master",
-    "stars": 303480,
-    "forks": 38257,
+    "stars": 303688,
+    "forks": 38292,
     "openIssues": 0,
-    "watchers": 1250,
+    "watchers": 1251,
     "contributors": 86,
-    "commits": 33282,
-    "sizeKb": 549971,
+    "commits": 33662,
+    "sizeKb": 552185,
     "createdAt": "2026-08-13T11:56:32Z",
-    "pushedAt": "2026-12-29T13:05:22Z",
+    "pushedAt": "2027-01-01T09:58:27Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 98977491
+        "bytes": 99775531
       },
       {
         "name": "CSS",
-        "bytes": 1404430
+        "bytes": 1418888
       },
       {
         "name": "Swift",
@@ -43,17 +43,23 @@
       },
       {
         "name": "JavaScript",
-        "bytes": 780828
+        "bytes": 781016
       }
     ],
-    "languageTotal": 105018302,
+    "languageTotal": 105833446,
     "release": {
-      "tag": "dsh-v0.4.1-alpha.1",
-      "publishedAt": "2026-12-29T13:06:03Z",
+      "tag": "dsh-v0.4.1-alpha.2",
+      "publishedAt": "2027-01-01T09:59:37Z",
       "prerelease": true
     },
-    "releaseCount": 57,
+    "releaseCount": 58,
     "releases": [
+      {
+        "tag": "dsh-v0.4.1-alpha.2",
+        "name": "v0.4.1-alpha.2",
+        "publishedAt": "2027-01-01T09:59:37Z",
+        "prerelease": true
+      },
       {
         "tag": "dsh-v0.4.1-alpha.1",
         "name": "v0.4.1-alpha.1",
@@ -401,27 +407,27 @@
       {
         "login": "tianyicui",
         "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "contributions": 7206
+        "contributions": 7222
       },
       {
         "login": "LegGasai",
         "avatarUrl": "https://avatars.githubusercontent.com/u/75920107?v=4",
-        "contributions": 4363
+        "contributions": 4401
       },
       {
         "login": "imccyu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
-        "contributions": 3066
+        "contributions": 3081
       },
       {
         "login": "CreatixChu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/142372241?v=4",
-        "contributions": 2573
+        "contributions": 2581
       },
       {
         "login": "turtle1999",
         "avatarUrl": "https://avatars.githubusercontent.com/u/301751225?v=4",
-        "contributions": 2348
+        "contributions": 2349
       },
       {
         "login": "kermanx",
@@ -431,7 +437,7 @@
       {
         "login": "Chinesezjc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/75373981?v=4",
-        "contributions": 1411
+        "contributions": 1416
       },
       {
         "login": "Dudu-0223",
@@ -441,7 +447,7 @@
       {
         "login": "grllll",
         "avatarUrl": "https://avatars.githubusercontent.com/u/90378390?v=4",
-        "contributions": 720
+        "contributions": 723
       },
       {
         "login": "winewill",
@@ -461,7 +467,12 @@
       {
         "login": "yudshj",
         "avatarUrl": "https://avatars.githubusercontent.com/u/16971372?v=4",
-        "contributions": 580
+        "contributions": 616
+      },
+      {
+        "login": "sjw1231",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77195784?v=4",
+        "contributions": 528
       },
       {
         "login": "hypatiamay",
@@ -469,19 +480,19 @@
         "contributions": 497
       },
       {
-        "login": "sjw1231",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/77195784?v=4",
-        "contributions": 406
-      },
-      {
         "login": "07akioni",
         "avatarUrl": "https://avatars.githubusercontent.com/u/18677354?v=4",
-        "contributions": 374
+        "contributions": 377
       },
       {
         "login": "Kingwl",
         "avatarUrl": "https://avatars.githubusercontent.com/u/6831019?v=4",
         "contributions": 362
+      },
+      {
+        "login": "shigma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?v=4",
+        "contributions": 347
       },
       {
         "login": "Tuyixiang",
@@ -519,11 +530,6 @@
         "contributions": 286
       },
       {
-        "login": "shigma",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?v=4",
-        "contributions": 258
-      },
-      {
         "login": "NI0317",
         "avatarUrl": "https://avatars.githubusercontent.com/u/87308515?v=4",
         "contributions": 185
@@ -531,7 +537,7 @@
       {
         "login": "std4453",
         "avatarUrl": "https://avatars.githubusercontent.com/u/13191718?v=4",
-        "contributions": 158
+        "contributions": 159
       },
       {
         "login": "Magolor",
@@ -569,18 +575,23 @@
         "contributions": 44
       },
       {
+        "login": "xlubai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/370166511?v=4",
+        "contributions": 44
+      },
+      {
         "login": "Stevring",
         "avatarUrl": "https://avatars.githubusercontent.com/u/22588993?v=4",
         "contributions": 39
       },
       {
-        "login": "LogosVeritas",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/338008799?v=4",
-        "contributions": 34
-      },
-      {
         "login": "turtle2099",
         "avatarUrl": "https://avatars.githubusercontent.com/u/324794412?v=4",
+        "contributions": 35
+      },
+      {
+        "login": "LogosVeritas",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/338008799?v=4",
         "contributions": 34
       },
       {
@@ -594,9 +605,9 @@
         "contributions": 28
       },
       {
-        "login": "xlubai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/370166511?v=4",
-        "contributions": 16
+        "login": "heiyan-2020",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/84650877?v=4",
+        "contributions": 18
       },
       {
         "login": "oraluben",
@@ -619,9 +630,9 @@
         "contributions": 10
       },
       {
-        "login": "heiyan-2020",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/84650877?v=4",
-        "contributions": 9
+        "login": "dependabot[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+        "contributions": 8
       },
       {
         "login": "kurisu-2002",
@@ -629,13 +640,13 @@
         "contributions": 8
       },
       {
-        "login": "dependabot[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
-        "contributions": 8
-      },
-      {
         "login": "agicy",
         "avatarUrl": "https://avatars.githubusercontent.com/u/43070415?v=4",
+        "contributions": 7
+      },
+      {
+        "login": "brickmaker",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21122249?v=4",
         "contributions": 7
       },
       {
@@ -646,11 +657,6 @@
       {
         "login": "TianleLin",
         "avatarUrl": "https://avatars.githubusercontent.com/u/31072824?v=4",
-        "contributions": 4
-      },
-      {
-        "login": "brickmaker",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/21122249?v=4",
         "contributions": 4
       },
       {
@@ -671,16 +677,16 @@
       {
         "login": "orcaecho",
         "avatarUrl": "https://avatars.githubusercontent.com/u/373066059?v=4",
+        "contributions": 3
+      },
+      {
+        "login": "acehinnnqru",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/26767631?v=4",
         "contributions": 2
       },
       {
         "login": "ericcaiwx-star",
         "avatarUrl": "https://avatars.githubusercontent.com/u/287630876?v=4",
-        "contributions": 2
-      },
-      {
-        "login": "acehinnnqru",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/26767631?v=4",
         "contributions": 2
       },
       {
@@ -721,88 +727,88 @@
     ],
     "commitList": [
       {
-        "sha": "c66d095",
-        "message": "Merge pull request #11485 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.1",
+        "sha": "361c7c0",
+        "message": "Merge pull request #11653 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.2",
         "author": "imccyu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
-        "date": "2026-12-29T12:29:57Z"
+        "date": "2027-01-01T09:17:34Z"
       },
       {
-        "sha": "5f2bcab",
-        "message": "release(vendor): cordis 4.3.1-alpha.1, cosmokit 1.11.1-alpha.1, element 0.4.1-alpha.1, fetch-file 1.1.1-alpha.1, group 1.3.1-alpha.1, hmr 1.3.1-alpha.1, http 1.7.1-alpha.1, im/adapter-lark 4.1.1-alpha.1, im/adapter-qq 4.1.1-alpha.1, im/adapter-telegram 4.1.1-alpha.1, im/core 5.1.1-alpha.1, im/element 4.1.1-alpha.1, im/markdown 4.1.1-alpha.1, include 1.3.1-alpha.1, loader 1.3.1-alpha.1, logger-console 1.3.1-alpha.1, schemastery 3.21.1-alpha.1, timer 1.4.1-alpha.1",
+        "sha": "b289297",
+        "message": "release(vendor): cordis 4.3.1-alpha.3, cosmokit 1.11.1-alpha.3, element 0.4.1-alpha.3, fetch-file 1.1.1-alpha.3, group 1.3.1-alpha.3, hmr 1.3.1-alpha.3, http 1.7.1-alpha.3, im/adapter-lark 4.1.1-alpha.3, im/adapter-qq 4.1.1-alpha.3, im/adapter-telegram 4.1.1-alpha.3, im/core 5.1.1-alpha.3, im/element 4.1.1-alpha.3, im/markdown 4.1.1-alpha.3, include 1.3.1-alpha.3, loader 1.3.1-alpha.3, logger-console 1.3.1-alpha.3, schemastery 3.21.1-alpha.3, timer 1.4.1-alpha.3",
         "author": "imccyu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
-        "date": "2026-12-29T12:20:26Z"
+        "date": "2027-01-01T09:14:52Z"
       },
       {
-        "sha": "fee17c3",
-        "message": "Merge pull request #11419 from deepseek-harness/feat/reveal-chat-on-use",
-        "author": "tianyicui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "date": "2026-12-29T12:15:02Z"
-      },
-      {
-        "sha": "224d9ac",
-        "message": "Merge pull request #11478 from deepseek-harness/ci/cache-playwright-linux-browsers",
-        "author": "tianyicui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "date": "2026-12-29T12:08:58Z"
-      },
-      {
-        "sha": "2b75d93",
-        "message": "fix(ci): keep Playwright metadata failures off the browser test path",
-        "author": "tianyicui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "date": "2026-12-29T11:26:43Z"
-      },
-      {
-        "sha": "daecbf9",
-        "message": "ci: share the Playwright browser archive across Linux web snapshots",
-        "author": "tianyicui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "date": "2026-12-29T11:08:53Z"
-      },
-      {
-        "sha": "d27782d",
-        "message": "fix(preset): offer Chat when an imported conversation opens",
-        "author": "tianyicui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53024?v=4",
-        "date": "2026-12-29T11:02:20Z"
-      },
-      {
-        "sha": "ada8445",
-        "message": "feat(ui-sidebar-documentpreview): 下线侧栏独立的纯文本预览 (#11467)",
-        "author": "yudshj",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/16971372?v=4",
-        "date": "2026-12-29T10:44:52Z"
-      },
-      {
-        "sha": "bcb9024",
-        "message": "Merge pull request #11119 from deepseek-harness/feat/cua-preset-tools",
-        "author": "CreatixChu",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/142372241?v=4",
-        "date": "2026-12-29T10:42:03Z"
-      },
-      {
-        "sha": "45600e8",
-        "message": "Merge pull request #10902 from deepseek-harness/thysrael/explicit-hostid-office",
-        "author": "heiyan-2020",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/84650877?v=4",
-        "date": "2026-12-29T10:39:43Z"
-      },
-      {
-        "sha": "0cbeb5d",
-        "message": "Merge pull request #11435 from deepseek-harness/feat/sdk-landlock-run",
-        "author": "fz",
-        "avatarUrl": "",
-        "date": "2026-12-29T10:35:52Z"
-      },
-      {
-        "sha": "feb0b02",
-        "message": "Merge pull request #11471 from deepseek-harness/worktree-sync-release-dsh-0.4.0-0.4.0-rc.2-to-master-202612291019",
+        "sha": "b0af707",
+        "message": "Merge pull request #11642 from deepseek-harness/refactor/cordis-fiber",
         "author": "imccyu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
-        "date": "2026-12-29T10:31:34Z"
+        "date": "2027-01-01T09:11:32Z"
+      },
+      {
+        "sha": "2e33fb9",
+        "message": "docs(cordis): clarify upstream sources for the Fiber sync",
+        "author": "shigma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?v=4",
+        "date": "2026-12-31T17:53:38Z"
+      },
+      {
+        "sha": "f3ac1ba",
+        "message": "fix(cordis): check staged bindings before startup and in-place updates",
+        "author": "shigma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?v=4",
+        "date": "2026-12-31T17:43:54Z"
+      },
+      {
+        "sha": "ca741a8",
+        "message": "chore(cordis): sync Fiber dependency tracking and setInject with cordiverse/cordis#467",
+        "author": "shigma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33423008?v=4",
+        "date": "2026-12-31T17:16:51Z"
+      },
+      {
+        "sha": "1ab81a6",
+        "message": "Merge pull request #11651 from deepseek-harness/fix/web-e2e-snapshot-clock-year",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2027-01-01T08:59:26Z"
+      },
+      {
+        "sha": "546fab7",
+        "message": "test(web): pin fixture clocks for fixed-day web snapshots",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2027-01-01T07:11:11Z"
+      },
+      {
+        "sha": "be0843a",
+        "message": "Merge pull request #11639 from deepseek-harness/worktree-release-dsh-0.4.1-alpha.2",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2026-12-31T10:32:29Z"
+      },
+      {
+        "sha": "23aeff7",
+        "message": "release(dsh): 0.4.1-alpha.2",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2026-12-31T10:02:54Z"
+      },
+      {
+        "sha": "9eb6684",
+        "message": "Merge pull request #11636 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.2",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2026-12-31T09:58:38Z"
+      },
+      {
+        "sha": "c05077b",
+        "message": "release(vendor): cordis 4.3.1-alpha.2, cosmokit 1.11.1-alpha.2, element 0.4.1-alpha.2, fetch-file 1.1.1-alpha.2, group 1.3.1-alpha.2, hmr 1.3.1-alpha.2, http 1.7.1-alpha.2, im/adapter-lark 4.1.1-alpha.2, im/adapter-qq 4.1.1-alpha.2, im/adapter-telegram 4.1.1-alpha.2, im/core 5.1.1-alpha.2, im/element 4.1.1-alpha.2, im/markdown 4.1.1-alpha.2, include 1.3.1-alpha.2, loader 1.3.1-alpha.2, logger-console 1.3.1-alpha.2, schemastery 3.21.1-alpha.2, timer 1.4.1-alpha.2",
+        "author": "imccyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/276526105?v=4",
+        "date": "2026-12-31T09:42:43Z"
       }
     ],
     "activity": [
@@ -1029,53 +1035,53 @@
       },
       {
         "week": 1796515200,
-        "total": 762,
+        "total": 767,
         "days": [
           56,
           169,
-          169,
+          172,
           124,
           120,
-          95,
+          97,
           29
         ]
       },
       {
         "week": 1797120000,
-        "total": 682,
+        "total": 724,
         "days": [
           102,
-          156,
-          135,
+          169,
+          150,
           97,
-          92,
-          71,
+          100,
+          77,
           29
         ]
       },
       {
         "week": 1797724800,
-        "total": 595,
+        "total": 674,
         "days": [
           63,
-          112,
-          96,
-          145,
-          82,
-          41,
-          56
+          134,
+          105,
+          160,
+          102,
+          44,
+          66
         ]
       },
       {
         "week": 1798329600,
-        "total": 218,
+        "total": 474,
         "days": [
-          59,
-          92,
-          67,
-          0,
-          0,
-          0,
+          62,
+          134,
+          130,
+          89,
+          51,
+          8,
           0
         ]
       }
@@ -1096,17 +1102,17 @@
       112,
       119,
       142,
-      126,
+      127,
       130,
-      119,
+      120,
       92,
       85,
       152,
-      112,
+      111,
       100,
       86,
       65,
-      65,
+      66,
       48,
       37,
       36,
@@ -1116,94 +1122,94 @@
       11,
       18,
       77,
-      213,
-      189,
-      221,
-      255,
-      301,
-      330,
-      359,
-      180,
+      216,
+      192,
+      227,
+      260,
+      304,
+      335,
+      366,
+      182,
       200,
-      165,
-      195,
-      162,
+      169,
+      198,
+      167,
       161,
-      161,
-      110,
-      66,
-      31,
-      25,
-      17,
+      158,
+      102,
+      69,
+      34,
+      22,
+      16,
       19,
       8,
       12,
-      12,
-      122,
-      232,
+      11,
+      121,
+      230,
       221,
-      255,
-      327,
-      361,
-      332,
-      307,
-      215,
-      170,
-      206,
-      201,
-      156,
-      140,
-      125,
-      98,
-      81,
-      58,
-      36,
+      254,
+      324,
+      362,
+      329,
+      301,
+      211,
+      173,
+      203,
+      196,
+      147,
+      135,
+      121,
+      96,
+      83,
+      54,
+      37,
       22,
       19,
       20,
       16,
       22,
-      116,
+      92,
       246,
       176,
       239,
-      308,
-      318,
-      339,
-      312,
-      207,
-      182,
-      151,
-      154,
-      126,
+      305,
+      310,
+      337,
+      294,
+      195,
+      186,
+      155,
+      155,
       130,
-      121,
+      131,
+      123,
       101,
-      76,
-      70,
-      30,
+      80,
+      72,
+      31,
       34,
       30,
       11,
-      14,
+      15,
       19,
       81,
-      203,
-      167,
-      261,
-      265,
-      286,
-      353,
-      380,
-      257,
-      203,
-      212,
       205,
+      169,
+      265,
+      266,
+      287,
+      357,
+      385,
+      260,
+      205,
+      214,
+      207,
       122,
       90,
       60,
-      62,
-      55,
+      65,
+      56,
       41,
       34,
       16,
@@ -1214,12 +1220,12 @@
       45,
       215,
       195,
-      263,
+      264,
       275,
-      331,
-      306,
-      258,
-      156,
+      332,
+      309,
+      260,
+      157,
       122,
       93,
       54,
@@ -1246,9 +1252,9 @@
       60,
       48,
       52,
-      79,
-      86,
-      61
+      80,
+      92,
+      64
     ]
   },
   {
@@ -1262,19 +1268,19 @@
     "topics": [],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 130953,
-    "forks": 17082,
+    "stars": 131054,
+    "forks": 17092,
     "openIssues": 333,
     "watchers": 370,
     "contributors": 325,
-    "commits": 16257,
-    "sizeKb": 242413,
+    "commits": 16289,
+    "sizeKb": 244981,
     "createdAt": "2025-08-09T14:03:50Z",
-    "pushedAt": "2026-12-31T21:46:44Z",
+    "pushedAt": "2027-01-01T19:47:00Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 64417640
+        "bytes": 65001683
       },
       {
         "name": "Swift",
@@ -1290,10 +1296,10 @@
       },
       {
         "name": "CSS",
-        "bytes": 546786
+        "bytes": 547650
       }
     ],
-    "languageTotal": 69364626,
+    "languageTotal": 69956880,
     "release": {
       "tag": "v1.12.0",
       "publishedAt": "2026-12-25T18:51:28Z",
@@ -1906,7 +1912,7 @@
       {
         "login": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "contributions": 10689
+        "contributions": 10721
       },
       {
         "login": "mitsuhiko",
@@ -2406,88 +2412,88 @@
     ],
     "commitList": [
       {
-        "sha": "0bf1039",
-        "message": "fix(coding-agent): replace delisted Moonshot default and test references",
-        "author": "mitsuhiko",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7396?v=4",
-        "date": "2026-12-31T21:46:38Z"
-      },
-      {
-        "sha": "a4aa08c",
-        "message": "fix(ai): use listed Moonshot models in reasoning tests",
-        "author": "mitsuhiko",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7396?v=4",
-        "date": "2026-12-31T21:39:28Z"
-      },
-      {
-        "sha": "dda8e30",
-        "message": "feat(ai): add Grok 5 Beta support",
-        "author": "mitsuhiko",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7396?v=4",
-        "date": "2026-12-31T21:39:16Z"
-      },
-      {
-        "sha": "b128625",
-        "message": "feat(pi-roam): a plugin installs the plugins it requires, with one yes (ERNDL-2015)",
+        "sha": "1f7a5ff",
+        "message": "fix(pi-roam): the steps for an iPhone's home screen say where Share is on iOS 27",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-31T15:20:27Z"
+        "date": "2027-01-01T18:57:50Z"
       },
       {
-        "sha": "65caf26",
-        "message": "feat(roam): the agents' remove tool deletes archived workspaces",
+        "sha": "0c0e2bf",
+        "message": "test(pi-roam): Pi on this device is pressed once the settings' sheet stands still",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-31T11:47:56Z"
+        "date": "2027-01-01T17:46:52Z"
       },
       {
-        "sha": "58ac65d",
-        "message": "fix(env): what the agent runs on macOS and Windows has normal priority, not a background job's",
+        "sha": "3ae0194",
+        "message": "feat(pi-roam): plugins written for an earlier release keep its contracts and schemas",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-31T01:26:32Z"
+        "date": "2027-01-01T16:12:45Z"
       },
       {
-        "sha": "6549fef",
-        "message": "fix(pi-roam): the Radius link backs off to 5 min while another host holds the server",
-        "author": "mitsuhiko",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7396?v=4",
-        "date": "2026-12-30T01:00:34Z"
-      },
-      {
-        "sha": "ed3cf65",
-        "message": "fix(env): the agent backs off to 5 min while another agent holds its server, and tells a copied machine to enroll as a new one",
-        "author": "mitsuhiko",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7396?v=4",
-        "date": "2026-12-30T01:00:32Z"
-      },
-      {
-        "sha": "c5896f3",
-        "message": "test(ai): Copilot's Grok routing is checked on grok-4.7, as Copilot no longer lists grok-4.5",
+        "sha": "467c484",
+        "message": "fix(pi-roam): 1.12.0's PortsKind and ForwardsOn are served again; the new list of a machine's forwards has a name of its own",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-29T19:59:55Z"
+        "date": "2027-01-01T15:58:18Z"
       },
       {
-        "sha": "1d33def",
-        "message": "docs(pi-roam): a widget's author is told how it opens files of the person's computer",
+        "sha": "807b598",
+        "message": "feat(chord): a package written for an earlier release of the app gets its published names as they were",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-29T19:53:33Z"
+        "date": "2027-01-01T15:58:08Z"
       },
       {
-        "sha": "d5c6ac0",
-        "message": "test(env): the 10,000-file listing test may take two minutes on Windows",
+        "sha": "6abe7fb",
+        "message": "feat(pi-roam): Settings offer Pi on the home screen, or as an app on a computer",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-28T02:37:06Z"
+        "date": "2027-01-01T15:39:54Z"
       },
       {
-        "sha": "4595411",
-        "message": "fix(env): on Windows a cancelled request or ended connection closes its socket",
+        "sha": "667943a",
+        "message": "feat(pi-roam): Pi on an iPhone's home screen signs itself in once",
         "author": "badlogic",
         "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
-        "date": "2026-12-28T02:17:29Z"
+        "date": "2027-01-01T15:39:54Z"
+      },
+      {
+        "sha": "2c8cf9d",
+        "message": "feat(pi-roam): agents read Pi Roam's changelog as pi:changelog",
+        "author": "badlogic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
+        "date": "2027-01-01T15:39:37Z"
+      },
+      {
+        "sha": "b4cc17b",
+        "message": "docs(pi-roam): moving a plugin's push worker into the Android app: look it up there, end the old one",
+        "author": "badlogic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
+        "date": "2027-01-01T13:03:06Z"
+      },
+      {
+        "sha": "8980639",
+        "message": "docs(pi-roam): a recipe for a plugin's own app on a phone, beside Pi's (rc-clock)",
+        "author": "badlogic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
+        "date": "2027-01-01T10:43:21Z"
+      },
+      {
+        "sha": "ac7f560",
+        "message": "feat(pi-roam): on Android the installed app lives under /pwa, leaving plugins room for apps of their own",
+        "author": "badlogic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
+        "date": "2027-01-01T10:43:14Z"
+      },
+      {
+        "sha": "72b4904",
+        "message": "feat(chord): some paths of the HTTP component can answer under a second prefix too (mirror)",
+        "author": "badlogic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/514052?v=4",
+        "date": "2027-01-01T10:43:10Z"
       }
     ],
     "activity": [
@@ -3156,14 +3162,14 @@
       },
       {
         "week": 1798329600,
-        "total": 14,
+        "total": 46,
         "days": [
           0,
           4,
-          2,
+          3,
           2,
           3,
-          3,
+          34,
           0
         ]
       }
@@ -3236,7 +3242,7 @@
       84,
       134,
       130,
-      89,
+      90,
       174,
       184,
       120,
@@ -3298,16 +3304,16 @@
       37,
       35,
       66,
-      93,
-      120,
-      122,
-      89,
-      63,
+      95,
+      129,
+      129,
+      92,
+      65,
       55,
+      79,
+      82,
+      103,
       74,
-      81,
-      102,
-      73,
       60,
       81,
       84,
@@ -3358,45 +3364,57 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 397220,
-    "forks": 83352,
-    "openIssues": 10176,
-    "watchers": 1684,
-    "contributors": 4104,
-    "commits": 151967,
-    "sizeKb": 24098063,
+    "stars": 397248,
+    "forks": 83366,
+    "openIssues": 10127,
+    "watchers": 1683,
+    "contributors": 4117,
+    "commits": 152286,
+    "sizeKb": 24119779,
     "createdAt": "2025-11-24T10:16:47Z",
-    "pushedAt": "2027-01-01T06:51:07Z",
+    "pushedAt": "2027-01-01T19:50:05Z",
     "languages": [
       {
         "name": "TypeScript",
-        "bytes": 521870391
+        "bytes": 523339699
       },
       {
         "name": "Swift",
-        "bytes": 30681015
+        "bytes": 30760041
       },
       {
         "name": "JavaScript",
-        "bytes": 12787040
+        "bytes": 12875202
       },
       {
         "name": "Kotlin",
-        "bytes": 11903031
+        "bytes": 11939612
       },
       {
         "name": "Shell",
-        "bytes": 3233074
+        "bytes": 3233208
       }
     ],
-    "languageTotal": 588091533,
+    "languageTotal": 589700573,
     "release": {
-      "tag": "v2026.12.26",
-      "publishedAt": "2027-01-01T05:54:53Z",
+      "tag": "v2026.12.27",
+      "publishedAt": "2027-01-01T15:43:47Z",
       "prerelease": false
     },
-    "releaseCount": 357,
+    "releaseCount": 359,
     "releases": [
+      {
+        "tag": "v2026.12.27",
+        "name": "openclaw 2026.12.27",
+        "publishedAt": "2027-01-01T15:43:47Z",
+        "prerelease": false
+      },
+      {
+        "tag": "v2027.1.1-beta.1",
+        "name": "openclaw 2027.1.1-beta.1",
+        "publishedAt": "2027-01-01T12:19:28Z",
+        "prerelease": true
+      },
       {
         "tag": "v2026.12.26",
         "name": "openclaw 2026.12.26",
@@ -3984,18 +4002,6 @@
         "name": "openclaw 2026.10.5-beta.3",
         "publishedAt": "2026-10-13T10:00:37Z",
         "prerelease": true
-      },
-      {
-        "tag": "v2026.10.5-beta.2",
-        "name": "openclaw 2026.10.5-beta.2",
-        "publishedAt": "2026-10-12T12:10:48Z",
-        "prerelease": true
-      },
-      {
-        "tag": "v2026.10.2",
-        "name": "openclaw 2026.10.2",
-        "publishedAt": "2026-10-12T05:34:44Z",
-        "prerelease": false
       }
     ],
     "contributorList": [
@@ -4007,17 +4013,17 @@
       {
         "login": "vincentkoc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
-        "contributions": 23379
+        "contributions": 23403
       },
       {
         "login": "roboclaw-bot",
         "avatarUrl": "https://avatars.githubusercontent.com/u/309084314?v=4",
-        "contributions": 7737
+        "contributions": 7796
       },
       {
         "login": "obviyus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "contributions": 5616
+        "contributions": 5711
       },
       {
         "login": "shakkernerd",
@@ -4027,7 +4033,7 @@
       {
         "login": "vyctorbrzezowski",
         "avatarUrl": "https://avatars.githubusercontent.com/u/51521767?v=4",
-        "contributions": 2562
+        "contributions": 2589
       },
       {
         "login": "RomneyDa",
@@ -4037,17 +4043,17 @@
       {
         "login": "joshavant",
         "avatarUrl": "https://avatars.githubusercontent.com/u/830519?v=4",
-        "contributions": 1594
+        "contributions": 1595
       },
       {
         "login": "daniel-lxs",
         "avatarUrl": "https://avatars.githubusercontent.com/u/57051444?v=4",
-        "contributions": 1344
+        "contributions": 1350
       },
       {
         "login": "openclaw-mantis[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/3588624?v=4",
-        "contributions": 1322
+        "contributions": 1323
       },
       {
         "login": "github-actions[bot]",
@@ -4057,7 +4063,7 @@
       {
         "login": "tideclaw-bot",
         "avatarUrl": "https://avatars.githubusercontent.com/u/346684585?v=4",
-        "contributions": 881
+        "contributions": 886
       },
       {
         "login": "Takhoffman",
@@ -4087,12 +4093,12 @@
       {
         "login": "Alix-007",
         "avatarUrl": "https://avatars.githubusercontent.com/u/267018309?v=4",
-        "contributions": 621
+        "contributions": 630
       },
       {
         "login": "hannesrudolph",
         "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
-        "contributions": 528
+        "contributions": 529
       },
       {
         "login": "vignesh07",
@@ -4102,12 +4108,12 @@
       {
         "login": "SunnyShu0925",
         "avatarUrl": "https://avatars.githubusercontent.com/u/265248434?v=4",
-        "contributions": 464
+        "contributions": 465
       },
       {
         "login": "VACInc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/3279061?v=4",
-        "contributions": 450
+        "contributions": 455
       },
       {
         "login": "zhangguiping-xydt",
@@ -4120,14 +4126,14 @@
         "contributions": 326
       },
       {
+        "login": "wangmiao0668000666",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/290215524?v=4",
+        "contributions": 256
+      },
+      {
         "login": "clawsweeper[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/3306130?v=4",
         "contributions": 255
-      },
-      {
-        "login": "wangmiao0668000666",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/290215524?v=4",
-        "contributions": 253
       },
       {
         "login": "giodl73-repo",
@@ -4142,7 +4148,7 @@
       {
         "login": "Leon-SK668",
         "avatarUrl": "https://avatars.githubusercontent.com/u/17695126?v=4",
-        "contributions": 237
+        "contributions": 239
       },
       {
         "login": "BunsDev",
@@ -4157,7 +4163,7 @@
       {
         "login": "masatohoshino",
         "avatarUrl": "https://avatars.githubusercontent.com/u/246810661?v=4",
-        "contributions": 220
+        "contributions": 221
       },
       {
         "login": "mbelinky",
@@ -4182,7 +4188,7 @@
       {
         "login": "mushuiyu886",
         "avatarUrl": "https://avatars.githubusercontent.com/u/266724580?v=4",
-        "contributions": 166
+        "contributions": 167
       },
       {
         "login": "Marvinthebored",
@@ -4205,14 +4211,14 @@
         "contributions": 145
       },
       {
-        "login": "mcaxtr",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7562095?v=4",
+        "login": "qingminglong",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34085845?v=4",
         "contributions": 144
       },
       {
-        "login": "qingminglong",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/34085845?v=4",
-        "contributions": 143
+        "login": "mcaxtr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7562095?v=4",
+        "contributions": 144
       },
       {
         "login": "ooiuuii",
@@ -4220,14 +4226,14 @@
         "contributions": 138
       },
       {
-        "login": "jesse-merhi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/79823012?v=4",
+        "login": "LiuwqGit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7065327?v=4",
         "contributions": 133
       },
       {
-        "login": "LiuwqGit",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7065327?v=4",
-        "contributions": 132
+        "login": "jesse-merhi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79823012?v=4",
+        "contributions": 133
       },
       {
         "login": "jacobtomlinson",
@@ -4270,13 +4276,18 @@
         "contributions": 109
       },
       {
-        "login": "xialonglee",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/22994703?v=4",
-        "contributions": 107
+        "login": "Satoshi-Kusumoto",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29630164?v=4",
+        "contributions": 108
       },
       {
         "login": "Solvely-Colin",
         "avatarUrl": "https://avatars.githubusercontent.com/u/211764741?v=4",
+        "contributions": 107
+      },
+      {
+        "login": "xialonglee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22994703?v=4",
         "contributions": 107
       },
       {
@@ -4287,11 +4298,6 @@
       {
         "login": "100yenadmin",
         "avatarUrl": "https://avatars.githubusercontent.com/u/239388517?v=4",
-        "contributions": 103
-      },
-      {
-        "login": "Satoshi-Kusumoto",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/29630164?v=4",
         "contributions": 103
       },
       {
@@ -4325,13 +4331,13 @@
         "contributions": 86
       },
       {
-        "login": "osolmaz",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2453968?v=4",
+        "login": "edenfunf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/146086744?v=4",
         "contributions": 85
       },
       {
-        "login": "edenfunf",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/146086744?v=4",
+        "login": "osolmaz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2453968?v=4",
         "contributions": 85
       },
       {
@@ -4357,7 +4363,7 @@
       {
         "login": "ericcurtin",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1694275?v=4",
-        "contributions": 78
+        "contributions": 79
       },
       {
         "login": "SebTardif",
@@ -4375,6 +4381,11 @@
         "contributions": 76
       },
       {
+        "login": "LinzeShi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/143524280?v=4",
+        "contributions": 75
+      },
+      {
         "login": "hxy91819",
         "avatarUrl": "https://avatars.githubusercontent.com/u/8814856?v=4",
         "contributions": 75
@@ -4385,18 +4396,13 @@
         "contributions": 73
       },
       {
-        "login": "LinzeShi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/143524280?v=4",
-        "contributions": 73
+        "login": "brokemac79",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/255583030?v=4",
+        "contributions": 72
       },
       {
-        "login": "PollyBot13",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/261872620?v=4",
-        "contributions": 71
-      },
-      {
-        "login": "Pick-cat",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/266665499?v=4",
+        "login": "galiniliev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5711535?v=4",
         "contributions": 71
       },
       {
@@ -4410,13 +4416,13 @@
         "contributions": 71
       },
       {
-        "login": "galiniliev",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/5711535?v=4",
+        "login": "Pick-cat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266665499?v=4",
         "contributions": 71
       },
       {
-        "login": "brokemac79",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/255583030?v=4",
+        "login": "PollyBot13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/261872620?v=4",
         "contributions": 71
       },
       {
@@ -4435,6 +4441,11 @@
         "contributions": 69
       },
       {
+        "login": "Yigtwxx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/156921875?v=4",
+        "contributions": 68
+      },
+      {
         "login": "MertBasar0",
         "avatarUrl": "https://avatars.githubusercontent.com/u/100199793?v=4",
         "contributions": 68
@@ -4442,11 +4453,6 @@
       {
         "login": "mmaps",
         "avatarUrl": "https://avatars.githubusercontent.com/u/3399869?v=4",
-        "contributions": 68
-      },
-      {
-        "login": "Yigtwxx",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/156921875?v=4",
         "contributions": 68
       },
       {
@@ -4492,7 +4498,7 @@
       {
         "login": "chelsealong",
         "avatarUrl": "https://avatars.githubusercontent.com/u/14966750?v=4",
-        "contributions": 56
+        "contributions": 57
       },
       {
         "login": "stevenlee-oai",
@@ -4502,88 +4508,88 @@
     ],
     "commitList": [
       {
-        "sha": "5657088",
-        "message": "fix: verify Windows release integrity after plugin capture reclamation (#238262)",
-        "author": "tideclaw-bot",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/346684585?v=4",
-        "date": "2027-01-01T06:46:14Z"
+        "sha": "e77cee3",
+        "message": "fix: show the OpenClaw mascot in Android notifications and themed icons (#237456)",
+        "author": "vyctorbrzezowski",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/51521767?v=4",
+        "date": "2027-01-01T19:50:02Z"
       },
       {
-        "sha": "158792c",
-        "message": "fix(ui): show a sent message once and keep it close to its turn (#238260)",
+        "sha": "b19a40c",
+        "message": "fix: retry empty Chat Completions tool finishes instead of silently losing reminders (#238607)",
+        "author": "vinny4820",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/259192651?v=4",
+        "date": "2027-01-01T19:49:36Z"
+      },
+      {
+        "sha": "4f2593a",
+        "message": "improve(android): say New message on the lock screen (#237577)",
+        "author": "vyctorbrzezowski",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/51521767?v=4",
+        "date": "2027-01-01T19:45:35Z"
+      },
+      {
+        "sha": "a05a54f",
+        "message": "refactor(perf): compare schema migration runs with Node (#238612)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2027-01-01T19:42:16Z"
+      },
+      {
+        "sha": "ad46ece",
+        "message": "refactor(gateway): remove unused terminal recovery from failed-turn teardown (#238673)",
+        "author": "VACInc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3279061?v=4",
+        "date": "2027-01-01T19:41:35Z"
+      },
+      {
+        "sha": "68f9b61",
+        "message": "fix(update): keep updating when the previous installation folder is gone (#238660)",
         "author": "obviyus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "date": "2027-01-01T06:44:27Z"
+        "date": "2027-01-01T19:36:10Z"
       },
       {
-        "sha": "8561fbe",
-        "message": "fix(doctor): keep QQBot accounts online and separate after an update (#238254)",
+        "sha": "8759373",
+        "message": "refactor: change one part of Android chat without conflicting with the others (#237583)",
+        "author": "vyctorbrzezowski",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/51521767?v=4",
+        "date": "2027-01-01T19:32:53Z"
+      },
+      {
+        "sha": "6611e72",
+        "message": "refactor(agents): share heredoc body matching in exec display (#238670)",
+        "author": "VACInc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3279061?v=4",
+        "date": "2027-01-01T19:31:11Z"
+      },
+      {
+        "sha": "6ef1e04",
+        "message": "fix(plugin-sdk): avoid false Doctor warnings for models outside a provider listing (#192656)",
+        "author": "kybrcore",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1667688?v=4",
+        "date": "2027-01-01T19:24:23Z"
+      },
+      {
+        "sha": "8caa94b",
+        "message": "fix(ui): keep both edits when two people turn on active hours (#238665)",
         "author": "obviyus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "date": "2027-01-01T06:35:19Z"
+        "date": "2027-01-01T19:22:17Z"
       },
       {
-        "sha": "ea8abe8",
-        "message": "fix(agents): do not repeat a late summary after a permanent refusal (#238265)",
+        "sha": "6099c58",
+        "message": "improve: send long chats through CLIProxyAPI faster on slow connections (#238652)",
         "author": "obviyus",
         "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "date": "2027-01-01T06:33:14Z"
+        "date": "2027-01-01T19:16:04Z"
       },
       {
-        "sha": "1d45a02",
-        "message": "docs: add OpenClaw 2026.12.26 patch release notes (#238117)",
-        "author": "hannesrudolph",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/49103247?v=4",
-        "date": "2027-01-01T06:29:48Z"
-      },
-      {
-        "sha": "4551796",
-        "message": "fix: stop requiring release notes to thank seb989241-bot (#238271)",
-        "author": "tideclaw-bot",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/346684585?v=4",
-        "date": "2027-01-01T06:28:46Z"
-      },
-      {
-        "sha": "4a2bafa",
-        "message": "fix: keep background service names after a restart (#237993)",
-        "author": "roboclaw-bot",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309084314?v=4",
-        "date": "2027-01-01T06:28:28Z"
-      },
-      {
-        "sha": "49217f7",
-        "message": "test(ios): keep the history timer out of recovery tests (#238258)",
-        "author": "obviyus",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "date": "2027-01-01T06:23:00Z"
-      },
-      {
-        "sha": "a199d28",
-        "message": "fix: stop a Bash failed notice after a deliberate NO_REPLY (#215775)",
-        "author": "ericcurtin",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1694275?v=4",
-        "date": "2027-01-01T06:22:58Z"
-      },
-      {
-        "sha": "be8050f",
-        "message": "fix: reject incompatible automation scripts before waiting for input (#231909)",
-        "author": "Atlas-45",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/193712260?v=4",
-        "date": "2027-01-01T06:22:28Z"
-      },
-      {
-        "sha": "ac52fa3",
-        "message": "fix: update Exa search types and provider description (#217813)",
-        "author": "kesku",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/62210496?v=4",
-        "date": "2027-01-01T06:21:56Z"
-      },
-      {
-        "sha": "64d07eb",
-        "message": "fix(ios): show Watch messages in the Watch chat right away (#238209)",
-        "author": "obviyus",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/22031114?v=4",
-        "date": "2027-01-01T06:21:02Z"
+        "sha": "2809a09",
+        "message": "test(ci): include resend in the operator authority test inventory (#238664)",
+        "author": "vincentkoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+        "date": "2027-01-01T19:15:43Z"
       }
     ],
     "activity": [
@@ -5252,15 +5258,15 @@
       },
       {
         "week": 1798329600,
-        "total": 3878,
+        "total": 4353,
         "days": [
           479,
           486,
           643,
           725,
-          1069,
-          476,
-          0
+          1071,
+          849,
+          100
         ]
       }
     ],
@@ -5334,38 +5340,38 @@
       89,
       68,
       126,
-      99,
-      139,
-      129,
-      107,
-      139,
-      111,
-      124,
-      104,
-      158,
       97,
-      110,
-      113,
-      117,
-      147,
-      156,
-      154,
-      139,
-      198,
-      158,
-      176,
-      148,
-      131,
-      116,
-      140,
-      119,
-      164,
+      137,
+      126,
+      104,
       135,
-      125,
-      116,
+      106,
       121,
-      119,
-      142,
+      102,
+      153,
+      92,
+      105,
+      110,
+      110,
+      138,
+      147,
+      141,
+      128,
+      183,
+      116,
+      149,
+      131,
+      120,
+      96,
+      123,
+      105,
+      147,
+      127,
+      118,
+      105,
+      108,
+      113,
+      139,
       134,
       130,
       110,
@@ -5384,35 +5390,35 @@
       103,
       130,
       122,
-      127,
-      144,
       128,
-      103,
-      114,
-      115,
-      111,
-      103,
-      99,
-      95,
-      118,
-      105,
-      132,
-      110,
-      126,
-      128,
+      145,
+      130,
+      107,
+      117,
       121,
-      100,
-      138,
-      118,
-      106,
-      88,
-      100,
-      96,
-      90,
+      115,
+      105,
       103,
-      93,
+      100,
       122,
+      112,
+      136,
+      118,
+      136,
       143,
+      147,
+      128,
+      157,
+      134,
+      118,
+      99,
+      116,
+      121,
+      115,
+      129,
+      110,
+      134,
+      149,
       123,
       99,
       73,
@@ -5460,45 +5466,57 @@
     ],
     "license": "",
     "defaultBranch": "main",
-    "stars": 278622,
-    "forks": 64063,
-    "openIssues": 56186,
-    "watchers": 1045,
-    "contributors": 8368,
-    "commits": 103119,
-    "sizeKb": 1981377,
+    "stars": 278752,
+    "forks": 64114,
+    "openIssues": 55696,
+    "watchers": 1044,
+    "contributors": 8372,
+    "commits": 103307,
+    "sizeKb": 1981400,
     "createdAt": "2025-07-22T22:22:28Z",
-    "pushedAt": "2027-01-01T06:50:26Z",
+    "pushedAt": "2027-01-01T19:51:15Z",
     "languages": [
       {
         "name": "Python",
-        "bytes": 180395457
+        "bytes": 181594684
       },
       {
         "name": "TypeScript",
-        "bytes": 78427959
+        "bytes": 79104413
       },
       {
         "name": "JavaScript",
-        "bytes": 4112190
+        "bytes": 4123911
       },
       {
         "name": "CSS",
-        "bytes": 1484542
+        "bytes": 1507356
       },
       {
         "name": "Shell",
-        "bytes": 962273
+        "bytes": 992229
       }
     ],
-    "languageTotal": 268432732,
+    "languageTotal": 270392686,
     "release": {
-      "tag": "v1.1.2",
-      "publishedAt": "2026-12-28T02:40:07Z",
+      "tag": "v1.1.3",
+      "publishedAt": "2027-01-01T19:26:41Z",
       "prerelease": false
     },
-    "releaseCount": 83,
+    "releaseCount": 85,
     "releases": [
+      {
+        "tag": "v1.1.3",
+        "name": "Hermes Agent v1.1.3",
+        "publishedAt": "2027-01-01T19:26:41Z",
+        "prerelease": false
+      },
+      {
+        "tag": "canary.20270101T064715Z-v1.1.2",
+        "name": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+        "publishedAt": "2027-01-01T07:21:45Z",
+        "prerelease": true
+      },
       {
         "tag": "canary.20261231T064742Z-v1.1.2",
         "name": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
@@ -6002,12 +6020,12 @@
       {
         "login": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "contributions": 40442
+        "contributions": 40510
       },
       {
         "login": "kshitijk4poor",
         "avatarUrl": "https://avatars.githubusercontent.com/u/82637225?v=4",
-        "contributions": 7806
+        "contributions": 7823
       },
       {
         "login": "c2h5oh",
@@ -6022,12 +6040,12 @@
       {
         "login": "unsupportedpastels",
         "avatarUrl": "https://avatars.githubusercontent.com/u/274530371?v=4",
-        "contributions": 2906
+        "contributions": 3028
       },
       {
         "login": "BearHuddleston",
         "avatarUrl": "https://avatars.githubusercontent.com/u/196404565?v=4",
-        "contributions": 2586
+        "contributions": 2592
       },
       {
         "login": "ethernet8023",
@@ -6042,7 +6060,7 @@
       {
         "login": "ghgoodreau",
         "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
-        "contributions": 969
+        "contributions": 976
       },
       {
         "login": "yoniebans",
@@ -6087,7 +6105,7 @@
       {
         "login": "fangliquanflq",
         "avatarUrl": "https://avatars.githubusercontent.com/u/280272527?v=4",
-        "contributions": 375
+        "contributions": 376
       },
       {
         "login": "Adolanium",
@@ -6502,88 +6520,88 @@
     ],
     "commitList": [
       {
-        "sha": "acda355",
-        "message": "fix(desktop): preserve transcript sibling spacing on response-reveal wrapper and skip img/svg",
-        "author": "kshitijk4poor",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/82637225?v=4",
-        "date": "2027-01-01T06:44:07Z"
+        "sha": "8a96a1b",
+        "message": "fix: open the preflight compaction gate on the provider's measured prompt (#181612)",
+        "author": "ghgoodreau",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "date": "2027-01-01T19:30:29Z"
       },
       {
-        "sha": "9642b78",
-        "message": "fix(desktop): strip hidden class from line clones, cap line reveal, and keep reel stable on pointer clicks",
-        "author": "kshitijk4poor",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/82637225?v=4",
-        "date": "2027-01-01T06:36:23Z"
+        "sha": "a12e3c4",
+        "message": "fix(model-metadata): scope the local context probe memo per credential (#181607)",
+        "author": "ghgoodreau",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "date": "2027-01-01T19:25:45Z"
       },
       {
-        "sha": "47b4bf2",
-        "message": "fix(desktop): address all review and CI findings on tool-call-motion reel and line reveal",
-        "author": "kshitijk4poor",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/82637225?v=4",
-        "date": "2026-12-31T16:45:06Z"
+        "sha": "00c218c",
+        "message": "fix(session): interrupt and steer refusals name the execution generation (#181608)",
+        "author": "ghgoodreau",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "date": "2027-01-01T19:15:52Z"
       },
       {
-        "sha": "5c19201",
-        "message": "feat(desktop): implement tool-call-motion spec (scrolling row reel + line-by-line response reveal)",
-        "author": "kshitijk4poor",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/82637225?v=4",
-        "date": "2026-12-31T16:26:58Z"
-      },
-      {
-        "sha": "bbc16af",
-        "message": "fix(desktop): Stop keeps a reply quiet before its first audio",
-        "author": "BearHuddleston",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/196404565?v=4",
-        "date": "2027-01-01T06:09:57Z"
-      },
-      {
-        "sha": "90b6f6f",
-        "message": "Merge pull request #181295 from NousResearch/fix/da-pin-and-gpus-b",
+        "sha": "e8b4b3f",
+        "message": "test(e2e): wait for the saved answer, and keep the recalled skills list off the sign-in checks",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:25:40Z"
+        "date": "2027-01-01T18:45:49Z"
       },
       {
-        "sha": "7ee86a1",
-        "message": "Merge PR #181349 into the combined branch",
+        "sha": "a4bf4f4",
+        "message": "test(desktop-e2e): count a reply once while the line reveal paints it from copies",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:17:42Z"
+        "date": "2027-01-01T18:45:45Z"
       },
       {
-        "sha": "5dd944d",
-        "message": "Merge PR #181342 into the combined branch",
+        "sha": "b59524b",
+        "message": "feat(desktop): put loop and heartbeat controls in their bar",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:17:42Z"
+        "date": "2027-01-01T18:16:45Z"
       },
       {
-        "sha": "69b3c8b",
-        "message": "Merge PR #181346 into the combined branch",
-        "author": "teknium1",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:17:42Z"
+        "sha": "66164f2",
+        "message": "fix(desktop): fence gateway reconnect coalescing by route (#181610)",
+        "author": "ghgoodreau",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "date": "2027-01-01T19:07:21Z"
       },
       {
-        "sha": "1f1b049",
-        "message": "Merge PR #181311 into the combined branch",
+        "sha": "c114eb7",
+        "message": "refactor(desktop): the check for a redrawn reply decides about failures itself",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:17:42Z"
+        "date": "2027-01-01T18:29:41Z"
       },
       {
-        "sha": "7e95c41",
-        "message": "Merge remote-tracking branch 'origin/main' into fix/da-carrier5",
+        "sha": "8cba1ff",
+        "message": "fix(desktop): a turn from another window is drawn in its place, once",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T06:17:41Z"
+        "date": "2027-01-01T18:22:01Z"
       },
       {
-        "sha": "60d1731",
-        "message": "fix(desktop): /restart never asks about another machine for a chat known only by its agent name",
+        "sha": "c65b16e",
+        "message": "test(desktop-e2e): measure the skill editor in the detail sheet",
         "author": "teknium1",
         "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
-        "date": "2027-01-01T05:34:55Z"
+        "date": "2027-01-01T18:35:56Z"
+      },
+      {
+        "sha": "93f342c",
+        "message": "test(desktop-e2e): clear a hidden agent's unread marker the gateway has not read",
+        "author": "teknium1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/127238744?v=4",
+        "date": "2027-01-01T18:35:51Z"
+      },
+      {
+        "sha": "e28f05f",
+        "message": "fix(desktop): the owner's queue hold follows its queue onto a new session key (#181606)",
+        "author": "ghgoodreau",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25194960?v=4",
+        "date": "2027-01-01T18:43:42Z"
       }
     ],
     "activity": [
@@ -6875,11 +6893,11 @@
       },
       {
         "week": 1780790400,
-        "total": 945,
+        "total": 946,
         "days": [
           159,
           171,
-          120,
+          121,
           131,
           150,
           93,
@@ -6992,14 +7010,14 @@
       },
       {
         "week": 1786233600,
-        "total": 1721,
+        "total": 1722,
         "days": [
           181,
           225,
           151,
           245,
           284,
-          364,
+          365,
           271
         ]
       },
@@ -7187,7 +7205,7 @@
       },
       {
         "week": 1795305600,
-        "total": 2778,
+        "total": 2779,
         "days": [
           280,
           297,
@@ -7195,7 +7213,7 @@
           459,
           412,
           285,
-          375
+          376
         ]
       },
       {
@@ -7226,40 +7244,40 @@
       },
       {
         "week": 1797120000,
-        "total": 5110,
+        "total": 5112,
         "days": [
           369,
           771,
           659,
           616,
           904,
-          1134,
+          1136,
           657
         ]
       },
       {
         "week": 1797724800,
-        "total": 4057,
+        "total": 4062,
         "days": [
-          364,
+          366,
           607,
           859,
           623,
           574,
           633,
-          397
+          400
         ]
       },
       {
         "week": 1798329600,
-        "total": 5456,
+        "total": 5641,
         "days": [
           776,
-          1272,
-          1077,
-          1401,
-          893,
-          37,
+          1273,
+          1118,
+          1454,
+          921,
+          99,
           0
         ]
       }
@@ -7276,18 +7294,18 @@
       45,
       34,
       58,
-      82,
+      80,
       91,
       97,
       63,
       55,
       75,
       148,
-      195,
+      194,
       201,
       140,
       85,
-      126,
+      127,
       128,
       157,
       150,
@@ -7311,24 +7329,24 @@
       187,
       178,
       260,
-      169,
+      170,
       155,
-      123,
-      193,
+      130,
+      204,
       119,
       113,
-      142,
-      101,
-      74,
+      149,
+      104,
+      84,
       110,
-      76,
+      75,
       115,
       89,
       99,
-      133,
+      132,
       130,
       282,
-      121,
+      124,
       135,
       116,
       135,
@@ -7346,7 +7364,7 @@
       61,
       66,
       78,
-      80,
+      79,
       213,
       106,
       87,
@@ -7354,85 +7372,85 @@
       128,
       163,
       152,
-      156,
-      163,
-      163,
-      186,
-      199,
-      176,
-      170,
-      134,
+      157,
+      175,
+      169,
+      197,
+      211,
+      185,
+      171,
+      135,
       155,
       141,
       100,
       107,
-      104,
+      103,
       95,
-      88,
+      87,
       55,
       79,
-      68,
+      67,
       112,
       150,
-      143,
+      147,
       135,
       131,
-      149,
+      154,
       145,
-      111,
-      166,
-      394,
-      145,
-      99,
-      97,
+      113,
+      170,
+      396,
+      147,
+      101,
+      101,
       136,
       198,
-      224,
-      154,
-      169,
+      222,
+      153,
+      170,
       100,
-      80,
-      59,
-      62,
-      71,
-      57,
-      120,
-      83,
-      98,
-      132,
-      88,
-      95,
-      121,
       86,
-      97,
-      143,
-      216,
-      185,
+      65,
+      69,
+      75,
+      64,
+      111,
+      79,
+      100,
       130,
-      107,
-      117,
-      113,
+      83,
+      90,
+      115,
+      76,
+      85,
+      139,
+      213,
+      173,
+      124,
+      92,
       99,
+      90,
+      94,
       47,
       63,
       43,
       79,
       75,
-      64,
+      58,
       53,
       84,
       88,
       178,
       76,
-      83,
+      84,
       94,
       133,
       99,
       95,
       97,
       100,
-      79,
-      92
+      80,
+      93
     ]
   },
   {
@@ -7446,9 +7464,9 @@
     "topics": [],
     "license": "Apache-2.0",
     "defaultBranch": "main",
-    "stars": 140900,
-    "forks": 22336,
-    "openIssues": 31928,
+    "stars": 140977,
+    "forks": 22351,
+    "openIssues": 31998,
     "watchers": 679,
     "contributors": 786,
     "commits": 15842,
@@ -9534,9 +9552,9 @@
     "topics": [],
     "license": "",
     "defaultBranch": "main",
-    "stars": 161150,
-    "forks": 24944,
-    "openIssues": 12878,
+    "stars": 161194,
+    "forks": 24953,
+    "openIssues": 12914,
     "watchers": 929,
     "contributors": 60,
     "commits": 1347,
@@ -11422,27 +11440,27 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 88412,
-    "forks": 12666,
-    "openIssues": 968,
+    "stars": 88575,
+    "forks": 12696,
+    "openIssues": 962,
     "watchers": 340,
-    "contributors": 851,
-    "commits": 5751,
-    "sizeKb": 141620,
+    "contributors": 857,
+    "commits": 5770,
+    "sizeKb": 142791,
     "createdAt": "2025-05-07T02:50:19Z",
-    "pushedAt": "2027-01-01T06:26:39Z",
+    "pushedAt": "2027-01-01T14:21:25Z",
     "languages": [
       {
         "name": "Python",
-        "bytes": 49949986
+        "bytes": 50258521
       },
       {
         "name": "TypeScript",
-        "bytes": 8798071
+        "bytes": 8826592
       },
       {
         "name": "MDX",
-        "bytes": 1705477
+        "bytes": 1706500
       },
       {
         "name": "Shell",
@@ -11453,7 +11471,7 @@
         "bytes": 192257
       }
     ],
-    "languageTotal": 61211046,
+    "languageTotal": 61549125,
     "release": {
       "tag": "v2.2.0",
       "publishedAt": "2026-11-04T12:56:57Z",
@@ -11489,7 +11507,7 @@
       {
         "login": "WillemJiang",
         "avatarUrl": "https://avatars.githubusercontent.com/u/219644?v=4",
-        "contributions": 347
+        "contributions": 348
       },
       {
         "login": "hetaoBackend",
@@ -11509,7 +11527,7 @@
       {
         "login": "AnnaSuSu",
         "avatarUrl": "https://avatars.githubusercontent.com/u/64579968?v=4",
-        "contributions": 152
+        "contributions": 154
       },
       {
         "login": "dependabot[bot]",
@@ -11687,6 +11705,11 @@
         "contributions": 19
       },
       {
+        "login": "furina1365",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191760093?v=4",
+        "contributions": 18
+      },
+      {
         "login": "Tong-bit-art",
         "avatarUrl": "https://avatars.githubusercontent.com/u/239565928?v=4",
         "contributions": 18
@@ -11704,11 +11727,6 @@
       {
         "login": "nothingyuancando",
         "avatarUrl": "https://avatars.githubusercontent.com/u/136825049?v=4",
-        "contributions": 17
-      },
-      {
-        "login": "furina1365",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/191760093?v=4",
         "contributions": 17
       },
       {
@@ -11792,6 +11810,11 @@
         "contributions": 12
       },
       {
+        "login": "juemimgcd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
+        "contributions": 12
+      },
+      {
         "login": "ajayr",
         "avatarUrl": "https://avatars.githubusercontent.com/u/809529?v=4",
         "contributions": 12
@@ -11857,13 +11880,13 @@
         "contributions": 11
       },
       {
-        "login": "kevinisbest",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/10130649?v=4",
+        "login": "HYYAlex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/232531662?v=4",
         "contributions": 11
       },
       {
-        "login": "HYYAlex",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/232531662?v=4",
+        "login": "kevinisbest",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10130649?v=4",
         "contributions": 11
       },
       {
@@ -11957,6 +11980,11 @@
         "contributions": 9
       },
       {
+        "login": "chaneray",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/104499485?v=4",
+        "contributions": 9
+      },
+      {
         "login": "ech0hol",
         "avatarUrl": "https://avatars.githubusercontent.com/u/87688412?v=4",
         "contributions": 9
@@ -11970,102 +11998,92 @@
         "login": "Kiteeater",
         "avatarUrl": "https://avatars.githubusercontent.com/u/145987840?v=4",
         "contributions": 9
-      },
-      {
-        "login": "juemimgcd",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
-        "contributions": 9
-      },
-      {
-        "login": "sclfcz",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/183041391?v=4",
-        "contributions": 9
       }
     ],
     "commitList": [
       {
-        "sha": "c9f2523",
-        "message": "fix(frontend): resume a reply after the connection drops (#9975)",
-        "author": "PohTeyToe",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/159722339?v=4",
-        "date": "2027-01-01T04:47:09Z"
+        "sha": "f253710",
+        "message": "fix(goal): ignore hidden reasoning when checking text progress (#10211)",
+        "author": "juemimgcd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
+        "date": "2027-01-01T14:21:25Z"
       },
       {
-        "sha": "aede2c1",
-        "message": "fix(runtime): prevent duplicate Steer retries after Gateway recovery (#10121)",
-        "author": "furina1365",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/191760093?v=4",
-        "date": "2027-01-01T04:44:04Z"
+        "sha": "707c687",
+        "message": "feat(memory): let users confirm facts to reset staleness and eviction freshness (#10182)",
+        "author": "mvanhorn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/455140?v=4",
+        "date": "2027-01-01T13:06:28Z"
       },
       {
-        "sha": "f070039",
-        "message": "fix(extensions): drop the old source when an upgrade moves to the package index (#10170)",
-        "author": "YukoOshima",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/17468913?v=4",
-        "date": "2027-01-01T03:54:53Z"
+        "sha": "076e59d",
+        "message": "fix(memory): migrate global DeerMem facts before single-fact lookups (#10082)",
+        "author": "yifjfgup",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/251269708?v=4",
+        "date": "2027-01-01T12:53:23Z"
       },
       {
-        "sha": "f3eff6b",
-        "message": "fix(scheduler): cap max_runs at the 32-bit INTEGER column limit (#10181)",
-        "author": "terrorgeek",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2458972?v=4",
-        "date": "2027-01-01T03:34:06Z"
+        "sha": "812f1e8",
+        "message": "fix(guardrails): reject non-bool allow verdicts in middleware and authz adapter (#10130)",
+        "author": "xyyyyds666-Temul",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/227314579?v=4",
+        "date": "2027-01-01T12:46:00Z"
       },
       {
-        "sha": "9fb9790",
-        "message": "chore(deps): move LangGraph Studio dependencies to optional [studio] extra (#10186)",
-        "author": "AnnaSuSu",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/64579968?v=4",
-        "date": "2027-01-01T03:31:31Z"
-      },
-      {
-        "sha": "1af22cd",
-        "message": "feat(runs): support caller-defined JSON Schema for final agent output (#10166)",
-        "author": "StormTian",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/39829981?v=4",
-        "date": "2027-01-01T03:15:34Z"
-      },
-      {
-        "sha": "6a1072d",
-        "message": "chore(deps): bump opensandbox from 1.3.1 to 1.3.2 in /backend (#10176)",
-        "author": "bascan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7222814?v=4",
-        "date": "2027-01-01T03:02:17Z"
-      },
-      {
-        "sha": "58c2aa5",
-        "message": "test: make scheduled task tests independent of the calendar year (#10196)",
+        "sha": "257e53b",
+        "message": "test(extensions): verify inline receipts separately from tool-visible results (#10208)",
         "author": "WillemJiang",
         "avatarUrl": "https://avatars.githubusercontent.com/u/219644?v=4",
-        "date": "2027-01-01T02:54:38Z"
+        "date": "2027-01-01T12:19:58Z"
       },
       {
-        "sha": "e6b034e",
-        "message": "fix(scheduler): keep notification polling alive after dependency cancellation (#10076)",
-        "author": "zHaooJ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/62532079?v=4",
-        "date": "2027-01-01T02:50:16Z"
+        "sha": "efe972c",
+        "message": "docs(frontend): compact the guide navigation for #9792 (#10189)",
+        "author": "124369776",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/192477976?v=4",
+        "date": "2027-01-01T11:06:53Z"
       },
       {
-        "sha": "22002b4",
-        "message": "fix(runtime): persist only acknowledged Redis text on interruption (#9986)",
-        "author": "luoxiao6645",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/168966994?v=4",
-        "date": "2027-01-01T02:49:13Z"
+        "sha": "c1a95a7",
+        "message": "refactor(channels): replace langgraph_sdk with thin Gateway HTTP/SSE client (#10188)",
+        "author": "AnnaSuSu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64579968?v=4",
+        "date": "2027-01-01T10:56:48Z"
       },
       {
-        "sha": "a23d1f1",
-        "message": "fix(scheduler): keep cron recovery past the consumed slot when the start clock lags (#10127)",
-        "author": "ryznren",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/233437187?v=4",
-        "date": "2027-01-01T02:47:47Z"
+        "sha": "780d2c9",
+        "message": "fix(persistence): translate application_name and connect_timeout for asyncpg (#9308)",
+        "author": "juemimgcd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
+        "date": "2027-01-01T10:06:15Z"
       },
       {
-        "sha": "0470ee6",
-        "message": "fix(data-analysis): preserve late fractional values in CSV imports (#10143)",
-        "author": "iamnotokaysinceuleft",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/277178570?v=4",
-        "date": "2027-01-01T01:41:51Z"
+        "sha": "d90619a",
+        "message": "fix(sandbox): preserve trailing slashes in LocalSandbox script paths (#10145)",
+        "author": "juemimgcd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217154229?v=4",
+        "date": "2027-01-01T10:04:27Z"
+      },
+      {
+        "sha": "3578667",
+        "message": "feat(deep-research): add claim evidence mapping and offline checks (#9796)",
+        "author": "xypw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/256772168?v=4",
+        "date": "2027-01-01T09:39:36Z"
+      },
+      {
+        "sha": "b6c302d",
+        "message": "fix(harness): render tool receipts inline so request history stays append-only (#7315)",
+        "author": "huangzz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5128516?v=4",
+        "date": "2027-01-01T09:37:38Z"
+      },
+      {
+        "sha": "6310875",
+        "message": "fix(mcp): prevent slow OAuth requests from blocking discovery on other servers (#10060)",
+        "author": "furina1365",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191760093?v=4",
+        "date": "2027-01-01T09:29:36Z"
       }
     ],
     "activity": [
@@ -12734,14 +12752,14 @@
       },
       {
         "week": 1798329600,
-        "total": 145,
+        "total": 164,
         "days": [
           31,
           42,
           34,
           18,
           9,
-          11,
+          30,
           0
         ]
       }
@@ -12869,12 +12887,12 @@
       41,
       11,
       3,
+      6,
       5,
-      3,
       7,
       2,
       14,
-      31,
+      32,
       49,
       51,
       44,
@@ -12883,11 +12901,11 @@
       16,
       63,
       66,
-      55,
-      53,
+      59,
+      58,
+      32,
       31,
-      30,
-      40,
+      44,
       74,
       75,
       49,

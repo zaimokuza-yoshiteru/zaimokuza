@@ -18,15 +18,15 @@
     ],
     "license": "MIT",
     "defaultBranch": "main",
-    "stars": 40,
+    "stars": 41,
     "forks": 17,
-    "openIssues": 5,
+    "openIssues": 4,
     "watchers": 0,
     "contributors": 10,
     "commits": 804,
-    "sizeKb": 23559,
+    "sizeKb": 19572,
     "createdAt": "2026-08-24T14:13:01Z",
-    "pushedAt": "2026-12-31T08:14:22Z",
+    "pushedAt": "2027-01-01T15:14:22Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -47,12 +47,18 @@
     ],
     "languageTotal": 11686069,
     "release": {
-      "tag": "v0.4.0-rc.2.6",
-      "publishedAt": "2026-12-31T08:05:52Z",
+      "tag": "v0.4.1-alpha.1.2",
+      "publishedAt": "2027-01-01T15:29:36Z",
       "prerelease": true
     },
-    "releaseCount": 112,
+    "releaseCount": 113,
     "releases": [
+      {
+        "tag": "v0.4.1-alpha.1.2",
+        "name": "v0.4.1-alpha.1.2",
+        "publishedAt": "2027-01-01T15:29:36Z",
+        "prerelease": true
+      },
       {
         "tag": "v0.4.0-rc.2.6",
         "name": "v0.4.0-rc.2.6",
@@ -645,12 +651,6 @@
         "tag": "v0.1.2-alpha.4",
         "name": "v0.1.2-alpha.4",
         "publishedAt": "2026-09-18T09:31:50Z",
-        "prerelease": true
-      },
-      {
-        "tag": "v0.1.2-alpha.3",
-        "name": "v0.1.2-alpha.3",
-        "publishedAt": "2026-09-18T09:31:45Z",
         "prerelease": true
       }
     ],
@@ -2162,10 +2162,10 @@
     "openIssues": 0,
     "watchers": 0,
     "contributors": 2,
-    "commits": 122,
-    "sizeKb": 1775,
+    "commits": 123,
+    "sizeKb": 1781,
     "createdAt": "2026-08-04T16:01:27Z",
-    "pushedAt": "2026-12-31T19:50:11Z",
+    "pushedAt": "2027-01-01T06:52:00Z",
     "languages": [
       {
         "name": "TypeScript",
@@ -2196,7 +2196,7 @@
       {
         "login": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "contributions": 97
+        "contributions": 98
       },
       {
         "login": "zaimokuza-yoshiteru",
@@ -2205,6 +2205,13 @@
       }
     ],
     "commitList": [
+      {
+        "sha": "27b2d48",
+        "message": "Refresh repository snapshots",
+        "author": "github-actions[bot]",
+        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
+        "date": "2027-01-01T06:51:59Z"
+      },
       {
         "sha": "294f603",
         "message": "Refresh repository snapshots",
@@ -2281,13 +2288,6 @@
         "author": "github-actions[bot]",
         "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
         "date": "2026-12-26T17:40:38Z"
-      },
-      {
-        "sha": "cec5906",
-        "message": "Refresh repository snapshots",
-        "author": "github-actions[bot]",
-        "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-26T05:51:55Z"
       }
     ],
     "activity": [
@@ -2566,14 +2566,14 @@
       },
       {
         "week": 1798329600,
-        "total": 10,
+        "total": 11,
         "days": [
           2,
           2,
           2,
           2,
           2,
-          0,
+          1,
           0
         ]
       }
@@ -2705,7 +2705,7 @@
       0,
       2,
       3,
-      2,
+      3,
       0,
       0,
       0,
